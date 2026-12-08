@@ -1,0 +1,24 @@
+<View>
+  <Header value="Разметка обогащённых аудиофайлов: выделите временные участки и назначьте эмоции"/>
+  <Audio name="audio" value="$audio"/>
+
+  <Labels name="emotion" toName="audio" choice="multiple" showInline="true">
+    <Label value="01 — neutral" background="#9E9E9E" hotkey="1"/>
+    <Label value="02 — calm" background="#4CAF50" hotkey="2"/>
+    <Label value="03 — happy" background="#FDD835" hotkey="3"/>
+    <Label value="04 — sad" background="#42A5F5" hotkey="4"/>
+    <Label value="05 — angry" background="#F44336" hotkey="5"/>
+    <Label value="06 — fearful" background="#AB47BC" hotkey="6"/>
+    <Label value="07 — disgust" background="#795548" hotkey="7"/>
+    <Label value="08 — surprised" background="#FB8C00" hotkey="8"/>
+  </Labels>
+
+  <Header value="Правила: прослушайте файл полностью; выделите участки двух эмоций; тишину не включайте; в зоне crossfade допускается пересечение двух меток" size="5"/>
+  <Choices name="quality" toName="audio" choice="multiple" showInline="true">
+    <Choice value="Границы определены уверенно"/>
+    <Choice value="Неуверенная граница перехода"/>
+    <Choice value="Есть шум или артефакт"/>
+    <Choice value="Требуется повторная проверка"/>
+  </Choices>
+  <TextArea name="comment" toName="audio" rows="2" editable="true" placeholder="Комментарий при неоднозначности (необязательно)"/>
+</View>
