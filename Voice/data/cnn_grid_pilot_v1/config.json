@@ -1,0 +1,49 @@
+{
+  "grid": {
+    "lr": [
+      0.00075,
+      0.001,
+      0.0025
+    ],
+    "weight_decay": [
+      0.0001,
+      0.01,
+      0.1
+    ],
+    "batch": [
+      32,
+      64
+    ],
+    "dropout": [
+      0.3,
+      0.5
+    ],
+    "scheduler": [
+      "none",
+      "plateau"
+    ]
+  },
+  "seed": 42,
+  "max_epochs": 15,
+  "patience": 4,
+  "architecture": "CNN avg+max, 3 blocks",
+  "loss": "BCEWithLogitsLoss with train pos_weight",
+  "optimizer": "AdamW",
+  "scheduler": "ReduceLROnPlateau(max AUC, factor=.5, patience=2, min_lr=.0001)",
+  "selection": "max macro ROC-AUC; ties macro F1 at 0.2 then lower unweighted BCE",
+  "train_original": 1931,
+  "train_qwen": 3000,
+  "manual_validation": 200,
+  "script_sha256": "29a93a901cea6870f8fefe92428473e81191456a37930370c757397c6301dd1f",
+  "model_sha256": "5818c77ebf00dc5e9838d4271fd626ddb03e89d18e78dfb54fe9cdbef1a4241b",
+  "loader_sha256": "9a12ae351615ff09442ca7ac9413c2eba6ab091e7180d7567891bd858bf6c4f8",
+  "plan_sha256": "e5b0385a738376fb1155292db83b72cd7a1e21602579912c30513ba2531a2c0d",
+  "fold_sha256": "af33a199f2e579074a4b41786de1039c790bbd1d8f7d1370fd33fed81f9313a4",
+  "manual_sha256": "6286096b4604f3d025d3efa240ce678891b341e134a73d1d130d1875b961422f",
+  "torch": "2.12.0",
+  "numpy": "2.2.6",
+  "python": "3.14.3",
+  "device": "cpu",
+  "threads": 4,
+  "note": "Exploratory tuning on reused manual validation; test excluded. One seed, no independent estimate."
+}

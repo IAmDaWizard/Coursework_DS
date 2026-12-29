@@ -1,0 +1,16 @@
+{
+  "train": 6994,
+  "validation": 1746,
+  "manual": 100,
+  "synthetic": 11055,
+  "sha256": {
+    "loss_-1.csv": "3fa58ba0996b72725ee7e85d26c4df55eb09a275f74f1a0cc4dafb5b5b0bb7cd",
+    "loss_1.csv": "3f6970718ecc5f487e10728e1463edf2036d886c16cfca5c4628ff821f13de92",
+    "manual_donors.csv": "0fde987b8639dba2eabf0bf20beaf21f84daab296bb9cf7eeeb2104c857668b9",
+    "manual_reconstructed.csv": "c887f5f0059a6f748ff5bea0fe06f584d7afd9e443f3e7e726809c4c2d671f14",
+    "synthetic.csv": "bcd1415c8c91c8b57bf374c4e0da62f95376a52e5958fb0fbd2cebae998b66e1",
+    "synthetic_small.csv": "caf30129503aebf3d04b79ef3e094097a56a21701c51d2bfdfcb8fec6a0fa940",
+    "train.csv": "89162f2f5e4a05eb5ec2e73f83a0a11dc6dc8f02651a6d2bf62bc117547228a6",
+    "validation.csv": "4da6c23c799382dc18d709a611ae01efe9c72eb654fdcd599b8a5489bcbc3e2d"
+  }
+}

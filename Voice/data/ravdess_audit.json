@@ -1,0 +1,54 @@
+{
+  "original": 2452,
+  "manual": 200,
+  "synthetic": 3000,
+  "labels": "RAVDESS filename emotion and actor codes checked against recovered metadata; not listening validation",
+  "duplicate_originals": [
+    "03-01-03-01-02-02-07.wav"
+  ],
+  "splits": {
+    "train": {
+      "files": 1455,
+      "actors": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "07",
+        "08",
+        "09",
+        "10",
+        "13",
+        "20",
+        "21",
+        "22",
+        "23"
+      ]
+    },
+    "val": {
+      "files": 476,
+      "actors": [
+        "11",
+        "12",
+        "15",
+        "17",
+        "18"
+      ]
+    },
+    "test": {
+      "files": 520,
+      "actors": [
+        "06",
+        "14",
+        "16",
+        "19",
+        "24"
+      ]
+    }
+  },
+  "cv": "5 speaker-disjoint folds on development; held-out test excluded",
+  "augmentation": "Manual and synthetic only in train; no synthetic in validation/test",
+  "plans": "experiment_plans: role and paths relative to Voice/data; adapt training loader before use",
+  "limitation": "Emotion labels on Qwen are generation targets, not independent listening validation"
+}

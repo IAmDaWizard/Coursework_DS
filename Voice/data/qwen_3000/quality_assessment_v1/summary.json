@@ -1,0 +1,76 @@
+{
+  "manual_files": 200,
+  "synthetic_files": 3000,
+  "verified_wav_hashes": 3200,
+  "valid_logmel": 3200,
+  "shared_pairs": 28,
+  "synthetic_seed_status": {
+    "recorded_per_segment": 30,
+    "not_recorded": 2970
+  },
+  "pooled_metrics": {
+    "duration_s": {
+      "manual_median": 5.708666666666667,
+      "synthetic_median": 6.69,
+      "wasserstein": 1.0341275347222219,
+      "ks_D": 0.39666666666666667
+    },
+    "rms_dbfs": {
+      "manual_median": -29.37861601316561,
+      "synthetic_median": -17.947836063254883,
+      "wasserstein": 10.560426440771536,
+      "ks_D": 0.8343333333333333
+    },
+    "peak_dbfs": {
+      "manual_median": -11.18135682476327,
+      "synthetic_median": -2.301175039426166,
+      "wasserstein": 7.711025043253844,
+      "ks_D": 0.7333333333333334
+    },
+    "silence_fraction": {
+      "manual_median": 0.361016689634053,
+      "synthetic_median": 0.10355029585798817,
+      "wasserstein": 0.24407927488866107,
+      "ks_D": 0.8173333333333334
+    },
+    "clipped_fraction": {
+      "manual_median": 0.0,
+      "synthetic_median": 0.0,
+      "wasserstein": 8.963767350276734e-09,
+      "ks_D": 0.002666666666666706
+    },
+    "zcr": {
+      "manual_median": 0.0878027426214051,
+      "synthetic_median": 0.12188362961374938,
+      "wasserstein": 0.03194665552472008,
+      "ks_D": 0.64
+    },
+    "centroid_hz": {
+      "manual_median": 459.4589967516639,
+      "synthetic_median": 367.56615235292645,
+      "wasserstein": 136.92042936009335,
+      "ks_D": 0.44799999999999995
+    },
+    "rolloff85_hz": {
+      "manual_median": 531.25,
+      "synthetic_median": 484.375,
+      "wasserstein": 207.02083333333331,
+      "ks_D": 0.30799999999999994
+    },
+    "flatness": {
+      "manual_median": 0.03393659585237589,
+      "synthetic_median": 0.030993187289816287,
+      "wasserstein": 0.02056447813118894,
+      "ks_D": 0.31766666666666665
+    }
+  },
+  "synthetic_with_full_scale_samples": 8,
+  "synthetic_near_silent": 0,
+  "limitations": [
+    "Descriptive distances, not emotion recognition accuracy or a pass threshold.",
+    "Manual clips are crossfaded external recordings, not an independent gold standard.",
+    "Speaker, language and recording conditions differ; pooled comparisons are confounded.",
+    "Two prompted emotions need independent listening validation.",
+    "Seed recorded per segment for 30 files only; unknown for the remaining 2970."
+  ]
+}

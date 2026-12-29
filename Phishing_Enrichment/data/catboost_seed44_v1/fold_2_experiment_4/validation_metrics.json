@@ -1,0 +1,17 @@
+{
+  "fold": 2,
+  "experiment": 4,
+  "name": "enrichment_and_small",
+  "seed": 44,
+  "train": 7192,
+  "validation": 1748,
+  "seconds": 2.909675124916248,
+  "peak_rss_bytes": 424050688,
+  "prefit_peak_rss_bytes": 255852544,
+  "accuracy": 0.9662471395881007,
+  "precision": 0.9576923076923077,
+  "recall": 0.9663648124191462,
+  "f1": 0.9620090148100451,
+  "roc_auc": 0.9951524198095997,
+  "log_loss": 0.08946921344839168
+}

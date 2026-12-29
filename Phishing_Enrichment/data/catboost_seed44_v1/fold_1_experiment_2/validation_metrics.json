@@ -1,0 +1,17 @@
+{
+  "fold": 1,
+  "experiment": 2,
+  "name": "reconstructed_enrichment",
+  "seed": 44,
+  "train": 7092,
+  "validation": 1748,
+  "seconds": 2.861916374997236,
+  "peak_rss_bytes": 429670400,
+  "prefit_peak_rss_bytes": 255836160,
+  "accuracy": 0.9427917620137299,
+  "precision": 0.9375812743823146,
+  "recall": 0.9327296248382924,
+  "f1": 0.9351491569390402,
+  "roc_auc": 0.9925405512986367,
+  "log_loss": 0.10866412256263223
+}

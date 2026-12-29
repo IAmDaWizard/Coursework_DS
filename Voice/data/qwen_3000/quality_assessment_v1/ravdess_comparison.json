@@ -1,0 +1,61 @@
+{
+  "ravdess_train_files": 1455,
+  "synthetic_files": 3000,
+  "metrics": {
+    "duration_s": {
+      "ravdess_train_median": 4.037354166666667,
+      "synthetic_median": 6.69,
+      "wasserstein": 2.7575191580756013,
+      "ks_D": 0.9292989690721649
+    },
+    "rms_dbfs": {
+      "ravdess_train_median": -36.88753338785104,
+      "synthetic_median": -17.947836063254883,
+      "wasserstein": 19.540487308633164,
+      "ks_D": 0.955512027491409
+    },
+    "peak_dbfs": {
+      "ravdess_train_median": -18.608813101145138,
+      "synthetic_median": -2.301175039426166,
+      "wasserstein": 16.22156520303811,
+      "ks_D": 0.9018591065292095
+    },
+    "silence_fraction": {
+      "ravdess_train_median": 0.6077348066298343,
+      "synthetic_median": 0.10355029585798817,
+      "wasserstein": 0.5238375248068213,
+      "ks_D": 0.997979381443299
+    },
+    "clipped_fraction": {
+      "ravdess_train_median": 0.0,
+      "synthetic_median": 0.0,
+      "wasserstein": 8.963767350276734e-09,
+      "ks_D": 0.002666666666666706
+    },
+    "zcr": {
+      "ravdess_train_median": 0.20573543840870573,
+      "synthetic_median": 0.12188362961374938,
+      "wasserstein": 0.0816360637434627,
+      "ks_D": 0.7727216494845361
+    },
+    "centroid_hz": {
+      "ravdess_train_median": 763.1819453276429,
+      "synthetic_median": 367.56615235292645,
+      "wasserstein": 418.25517207120265,
+      "ks_D": 0.9235567010309278
+    },
+    "rolloff85_hz": {
+      "ravdess_train_median": 1078.125,
+      "synthetic_median": 484.375,
+      "wasserstein": 665.7633161512027,
+      "ks_D": 0.8876288659793814
+    },
+    "flatness": {
+      "ravdess_train_median": 0.05557056583874139,
+      "synthetic_median": 0.030993187289816287,
+      "wasserstein": 0.03257078477172194,
+      "ks_D": 0.5364295532646048
+    }
+  },
+  "limitation": "Pooled descriptive comparison: RAVDESS is single-label, English speech/song; Qwen is multilingual and uses one synthetic voice. Not an emotion-accuracy test."
+}

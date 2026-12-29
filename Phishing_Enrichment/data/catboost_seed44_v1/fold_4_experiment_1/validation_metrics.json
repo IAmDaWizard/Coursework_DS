@@ -1,0 +1,17 @@
+{
+  "fold": 4,
+  "experiment": 1,
+  "name": "original",
+  "seed": 44,
+  "train": 6990,
+  "validation": 1750,
+  "seconds": 2.8437221250496805,
+  "peak_rss_bytes": 422035456,
+  "prefit_peak_rss_bytes": 255688704,
+  "accuracy": 0.9628571428571429,
+  "precision": 0.9695364238410596,
+  "recall": 0.9457364341085271,
+  "f1": 0.9574885546108568,
+  "roc_auc": 0.9922910842123098,
+  "log_loss": 0.10442050461616216
+}

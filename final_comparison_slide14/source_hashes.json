@@ -1,0 +1,12 @@
+{
+  "/Users/aleksandr/Desktop/Coursework/Voice/data/cnn_cv_selected34_v1/fold_metrics.csv": "4aba041f44fa57d4581c030c9701f5703ec1240c5feb2a449c554ac5c6a793c1",
+  "/Users/aleksandr/Desktop/Coursework/Voice/data/cnn_cv_selected34_v1/config.json": "757bedf88015cb5431c165d1755d32cb6a8e58f560bc83f2f19b5edd5b62d093",
+  "/Users/aleksandr/Desktop/Coursework/Voice/data/cnn_cv_selected34_v1/final_test/test_metrics.csv": "2a203b08fa630ace0d1447cb17d5d944010ff18282348f87ad3868caeebb306a",
+  "/Users/aleksandr/Desktop/Coursework/Voice/data/cnn_cv_selected34_v1/final_test/noise_metrics.csv": "502aeae98aa8b2b203b6427ce6f5f967a15b3a62b478130ae7920e16d666ad48",
+  "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/validation_metrics.csv": "4fa2b495348722ee356f3da7ad657a6f6d07f31bf2c71206b19203afc730a583",
+  "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/test_metrics.csv": "7963b7e3da83121694432e305f3df61ec0159e08b8b9ada7046832dd3f3bb30b",
+  "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/noise_fold_means.csv": "3838cd1cbdf0c11b4bb46988a9d1cbea97f5d8f27772048141cb5f24fbb513db",
+  "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/protocol.json": "8c1f2783af885e52702054d17228d19ee57ff9c5ba7f2f01c17571a756c6964a",
+  "/Users/aleksandr/Desktop/Coursework/Voice/data/cv5_speaker/heldout_test.csv": "0241cd7f6ace4642e244c047d9f9bd856c840fe09014f8d297f2e8e83eb89b67",
+  "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/training_ready_v2/heldout_test.csv": "82e7d03a80e8f6ea59b592474b12ab40cb8ac5b6863c47e8213857048e8b792c"
+}

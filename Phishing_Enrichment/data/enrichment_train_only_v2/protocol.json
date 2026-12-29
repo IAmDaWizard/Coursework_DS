@@ -1,0 +1,156 @@
+{
+  "method": "Nearest same-class donor by Hamming distance on retained fields; prefer unused vectors among equal-distance donors, then train CSV line",
+  "seed": null,
+  "input_sha256": "05b2f14a01a0bd84675727d0034791b35a3b79282797d60a5a4f62121fae7d02",
+  "features": [
+    "having_IP_Address",
+    "URL_Length",
+    "Shortining_Service",
+    "having_At_Symbol",
+    "double_slash_redirecting",
+    "Prefix_Suffix",
+    "having_Sub_Domain",
+    "SSLfinal_State",
+    "Domain_registeration_length",
+    "Favicon",
+    "port",
+    "HTTPS_token",
+    "Request_URL",
+    "URL_of_Anchor",
+    "Links_in_tags",
+    "SFH",
+    "Submitting_to_email",
+    "Abnormal_URL",
+    "Redirect",
+    "on_mouseover",
+    "RightClick",
+    "popUpWidnow",
+    "Iframe",
+    "age_of_domain",
+    "DNSRecord",
+    "web_traffic",
+    "Page_Rank",
+    "Google_Index",
+    "Links_pointing_to_page"
+  ],
+  "retained_fields": [
+    "having_IP_Address",
+    "URL_Length",
+    "Shortining_Service",
+    "having_At_Symbol",
+    "double_slash_redirecting",
+    "Prefix_Suffix",
+    "having_Sub_Domain",
+    "SSLfinal_State",
+    "port",
+    "HTTPS_token",
+    "Redirect",
+    "DNSRecord",
+    "web_traffic",
+    "Page_Rank",
+    "Links_pointing_to_page"
+  ],
+  "excluded": [
+    "Statistical_report"
+  ],
+  "limitation": "Original observation masks were not saved. Retained fields were assigned before imputation by the historical script, including proxy features. All other fields are recomputed, not recovered. Class-conditional imputation may introduce artifacts. Original URLs and donor provenance are not recovered.",
+  "validation": "Donors are exclusively rows of the named train.csv. No validation/test data used for donor choice. No models trained.",
+  "partitions": {
+    "fixed_60_20_20": {
+      "train_rows": 6633,
+      "manual_rows": 100,
+      "manual_classes": {
+        "-1": 50,
+        "1": 50
+      },
+      "unique_manual_vectors": 48,
+      "donor_rows_used": 17,
+      "train_sha256": "294fc2a9f4af28147b9c5d891345ed4c4400c858db464da75ee53498f6593227",
+      "sha256": {
+        "donor_manifest.csv": "13caa0ffda8f3e1997233c1d9a95826f157a5d78c749d3d1a68775d97de00d41",
+        "manual_reconstructed.csv": "b4abb82bcc2302ad78cbaa618b5e384f5d25c7245543d14bd91529c1ad725a8e",
+        "train_with_manual.csv": "51d5914da261572878d5a9f2ef34ab6264c1de45442b417ac06e90a45b80e72c"
+      }
+    },
+    "fold_1": {
+      "train_rows": 6992,
+      "manual_rows": 100,
+      "manual_classes": {
+        "-1": 50,
+        "1": 50
+      },
+      "unique_manual_vectors": 48,
+      "donor_rows_used": 18,
+      "train_sha256": "af71d8a05bb703e924170035d9c9a49e789436d24962b7ffd07a1cbb2a65e19f",
+      "sha256": {
+        "donor_manifest.csv": "e7c46df660ac8f5dddc3bc49badebe963c601d2274538cba6ac8962f821e3996",
+        "manual_reconstructed.csv": "911054b109441576444d44096f91961116321fd7a14d5864dc60eb588b8bda94",
+        "train_with_manual.csv": "3e42d0298fce7f633615d8d85cb64cb348ffc9b07f068ad373e0c726f06b3223"
+      }
+    },
+    "fold_2": {
+      "train_rows": 6992,
+      "manual_rows": 100,
+      "manual_classes": {
+        "-1": 50,
+        "1": 50
+      },
+      "unique_manual_vectors": 54,
+      "donor_rows_used": 20,
+      "train_sha256": "cde670c6f4aa661cc650378fed0943e10c1c0fdeb2c2c6e710522f9fba6a4a33",
+      "sha256": {
+        "donor_manifest.csv": "3f5abe0d7221c689c16b1182846777e25a1bbb51d08058fbc885c9e09b2f6a93",
+        "manual_reconstructed.csv": "ae572f9ff884485af2a31323d02a356ce7f922ad8fba323009d5cfb0bce845fb",
+        "train_with_manual.csv": "b2e9cdfa58447b1a17bf08b173b57cdb1431c311f2d8304275e4e57239635075"
+      }
+    },
+    "fold_3": {
+      "train_rows": 6992,
+      "manual_rows": 100,
+      "manual_classes": {
+        "-1": 50,
+        "1": 50
+      },
+      "unique_manual_vectors": 54,
+      "donor_rows_used": 24,
+      "train_sha256": "2baa86af8eecd261960f5ab9c730b287ecfba8b28cc2769f9b46d07d1c0994a1",
+      "sha256": {
+        "donor_manifest.csv": "cd82c5ae029abe21370a573441baf4ec902f84a07e7c68f143d912076033f223",
+        "manual_reconstructed.csv": "c83c738de8c887140d96b60ab50e76895d774a8b64e0cf5fbc220cb1a4b919a8",
+        "train_with_manual.csv": "074875fff7110923972f352b901b046567aab3fc15055b34c9f7cc0b4d739947"
+      }
+    },
+    "fold_4": {
+      "train_rows": 6990,
+      "manual_rows": 100,
+      "manual_classes": {
+        "-1": 50,
+        "1": 50
+      },
+      "unique_manual_vectors": 53,
+      "donor_rows_used": 19,
+      "train_sha256": "831fea05105dc89fb5be8dddbe48c02d1a3e21f2b9e9833ddd53f1aed1aef29e",
+      "sha256": {
+        "donor_manifest.csv": "d1ef05ecbb640ae1f26fdb8a72a1ce3aa2d59b4c828a4eb534b67cf673383aa0",
+        "manual_reconstructed.csv": "afcc8699e46c626f6e54a2e95f328a2d375f5e0901d37f47382d14cf6aeb7010",
+        "train_with_manual.csv": "6d304b19c8fd1809c23fc205e7fb75d454b342b1a8ee38c41181ebf1af00e985"
+      }
+    },
+    "fold_5": {
+      "train_rows": 6994,
+      "manual_rows": 100,
+      "manual_classes": {
+        "-1": 50,
+        "1": 50
+      },
+      "unique_manual_vectors": 54,
+      "donor_rows_used": 20,
+      "train_sha256": "89162f2f5e4a05eb5ec2e73f83a0a11dc6dc8f02651a6d2bf62bc117547228a6",
+      "sha256": {
+        "donor_manifest.csv": "e36251a13acbd73817f206a26cdfcbb5506278eb87a7fa2e8e8843fc39469c0e",
+        "manual_reconstructed.csv": "9beedb28dc43676f2ef1c4aeaeaf7e3e6d34bc90dc8aec018a9d91b2589253bc",
+        "train_with_manual.csv": "d522a5f97da9ef87f8c1cd3c9e92b40103aa3a3d4934ee2cf075d013ec44659b"
+      }
+    }
+  }
+}

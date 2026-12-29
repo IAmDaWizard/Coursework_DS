@@ -1,0 +1,104 @@
+{
+  "seed": 42,
+  "strategy": "seeded largest-first feature-group allocation to stratified 60/20/20 targets",
+  "source_sha256": {
+    "data/original/Training Dataset.arff": "3bcf93b1612306537ee2737751f1bac185b2a77886ab376644c3bf0c7f7cb3e6",
+    "data/enriched/Training Dataset Enriched PhishTank.arff": "ebc87763ba710e6bdc70e41e1c89647b2bab962dfe41f5c803a0b07f99b2a917",
+    "data/enriched/Enrichment Instances.xlsx": "4357e9ef619d88b4917e19a49faebe8e8b210513a3cb4af46f2c57b3b130750d"
+  },
+  "original": {
+    "rows": 11055,
+    "classes": {
+      "-1": 4898,
+      "1": 6157
+    },
+    "missing_or_invalid_values": 0,
+    "unique_full_rows": 5849,
+    "duplicate_full_rows_excess": 5206,
+    "unique_feature_groups": 5785,
+    "conflicting_feature_groups": 64,
+    "rows_in_conflicting_groups": 357
+  },
+  "enriched_combined": {
+    "rows": 11155,
+    "classes": {
+      "-1": 4948,
+      "1": 6207
+    },
+    "missing_or_invalid_values": 0,
+    "unique_full_rows": 5944,
+    "duplicate_full_rows_excess": 5211,
+    "unique_feature_groups": 5880,
+    "conflicting_feature_groups": 64,
+    "rows_in_conflicting_groups": 357
+  },
+  "enrichment_only": {
+    "rows": 100,
+    "classes": {
+      "-1": 50,
+      "1": 50
+    },
+    "missing_or_invalid_values": 0,
+    "unique_full_rows": 95,
+    "duplicate_full_rows_excess": 5,
+    "unique_feature_groups": 95,
+    "conflicting_feature_groups": 0,
+    "rows_in_conflicting_groups": 0
+  },
+  "original_unchanged_prefix": true,
+  "enrichment_feature_matches": {
+    "none": 100
+  },
+  "splits": {
+    "train": {
+      "rows": 6633,
+      "classes": {
+        "-1": 2939,
+        "1": 3694
+      },
+      "missing_or_invalid_values": 0,
+      "unique_full_rows": 3508,
+      "duplicate_full_rows_excess": 3125,
+      "unique_feature_groups": 3471,
+      "conflicting_feature_groups": 37,
+      "rows_in_conflicting_groups": 213
+    },
+    "val": {
+      "rows": 2211,
+      "classes": {
+        "1": 1231,
+        "-1": 980
+      },
+      "missing_or_invalid_values": 0,
+      "unique_full_rows": 1169,
+      "duplicate_full_rows_excess": 1042,
+      "unique_feature_groups": 1157,
+      "conflicting_feature_groups": 12,
+      "rows_in_conflicting_groups": 64
+    },
+    "test": {
+      "rows": 2211,
+      "classes": {
+        "-1": 979,
+        "1": 1232
+      },
+      "missing_or_invalid_values": 0,
+      "unique_full_rows": 1172,
+      "duplicate_full_rows_excess": 1039,
+      "unique_feature_groups": 1157,
+      "conflicting_feature_groups": 15,
+      "rows_in_conflicting_groups": 80
+    }
+  },
+  "cross_split_feature_overlap": 0,
+  "enrichment_status": "All 100 withheld: same-class imputation used full original data; donor IDs unavailable.",
+  "output_sha256": {
+    "conflicting_labels.csv": "a2476e7c86f706523adac5e1fcc7fdb9da61b96c7e1f5ce87dc1ca5f797db6b2",
+    "enrichment_audit.csv": "93f0d9926c366acd4080f111e4a2dcf08f304abf56392e8ed842f0176cdae47f",
+    "enrichment_pending_review.csv": "05b2f14a01a0bd84675727d0034791b35a3b79282797d60a5a4f62121fae7d02",
+    "split_manifest.csv": "beb3162b4082b125c9c49edef90d1acccf2d924f99cb114a90c3147a995c2b1a",
+    "test.csv": "1f7e7e98b5c2849887fec2577de26ddbdb284040a2bbbbab61514a2149256552",
+    "train.csv": "294fc2a9f4af28147b9c5d891345ed4c4400c858db464da75ee53498f6593227",
+    "val.csv": "1e8d194760877aea47ddea3482f150983336155babe8bcf9eb9854e0605c4874"
+  }
+}

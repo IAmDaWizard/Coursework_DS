@@ -1,0 +1,4 @@
+﻿annotator_a,annotator_b,valid,excluded,matches,observed_agreement,expected_agreement,cohen_kappa
+dubchak,dan,200,0,161,0.805,0.035975,0.7977230880941885
+dubchak,egor,200,0,146,0.73,0.03605,0.7199024845687017
+dan,egor,200,0,149,0.745,0.0374,0.7350924579264492

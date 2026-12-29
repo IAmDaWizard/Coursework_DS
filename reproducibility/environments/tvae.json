@@ -1,0 +1,11 @@
+{
+  "python_config": "home = /Library/Frameworks/Python.framework/Versions/3.14/bin\ninclude-system-site-packages = true\nversion = 3.14.3\nexecutable = /Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14\ncommand = /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -m venv --system-site-packages /Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/.venv-tvae\n",
+  "packages": [
+    "ctgan==0.13.0",
+    "numpy==2.5.5",
+    "pip==25.3",
+    "rdt==2.1.0",
+    "setuptools==81.0.0"
+  ],
+  "method": "installed distribution metadata; platform-specific"
+}

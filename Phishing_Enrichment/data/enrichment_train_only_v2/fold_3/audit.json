@@ -1,0 +1,16 @@
+{
+  "train_rows": 6992,
+  "manual_rows": 100,
+  "manual_classes": {
+    "-1": 50,
+    "1": 50
+  },
+  "unique_manual_vectors": 54,
+  "donor_rows_used": 24,
+  "train_sha256": "2baa86af8eecd261960f5ab9c730b287ecfba8b28cc2769f9b46d07d1c0994a1",
+  "sha256": {
+    "donor_manifest.csv": "cd82c5ae029abe21370a573441baf4ec902f84a07e7c68f143d912076033f223",
+    "manual_reconstructed.csv": "c83c738de8c887140d96b60ab50e76895d774a8b64e0cf5fbc220cb1a4b919a8",
+    "train_with_manual.csv": "074875fff7110923972f352b901b046567aab3fc15055b34c9f7cc0b4d739947"
+  }
+}

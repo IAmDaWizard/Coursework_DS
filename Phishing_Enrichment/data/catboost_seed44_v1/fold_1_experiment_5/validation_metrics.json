@@ -1,0 +1,17 @@
+{
+  "fold": 1,
+  "experiment": 5,
+  "name": "full_synthetic",
+  "seed": 44,
+  "train": 18047,
+  "validation": 1748,
+  "seconds": 5.452340167015791,
+  "peak_rss_bytes": 533544960,
+  "prefit_peak_rss_bytes": 269500416,
+  "accuracy": 0.9462242562929062,
+  "precision": 0.9472990777338604,
+  "recall": 0.9301423027166882,
+  "f1": 0.9386422976501305,
+  "roc_auc": 0.9936298802534249,
+  "log_loss": 0.10161789560392863
+}

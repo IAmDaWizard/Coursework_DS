@@ -1,0 +1,72 @@
+{
+  "source": "/Users/aleksandr/Desktop/Coursework/Voice/data/annotation_agreement/consensus_review.csv",
+  "sha256": "da821df973a04e3d25055d77eac6d77db8cb21687d244b097e39f316ab10433d",
+  "rows": 200,
+  "statuses": {
+    "unanimous": 141,
+    "resolved_by_user_preference": 26,
+    "majority_2_of_3": 33
+  },
+  "rows_with_issues": 0,
+  "issue_counts": {},
+  "metric_unit": "Exact unordered emotion pair, including repeats; invalid votes excluded pairwise",
+  "fallback_rule": "For three distinct votes, earlier documented decision selects dubchak; the CSV alone cannot verify the adjudication process or independent provenance.",
+  "percentage": [
+    {
+      "annotator_a": "dubchak",
+      "annotator_b": "dan",
+      "valid": 200,
+      "excluded": 0,
+      "matches": 161,
+      "agreement_percent": 80.5
+    },
+    {
+      "annotator_a": "dubchak",
+      "annotator_b": "egor",
+      "valid": 200,
+      "excluded": 0,
+      "matches": 146,
+      "agreement_percent": 73.0
+    },
+    {
+      "annotator_a": "dan",
+      "annotator_b": "egor",
+      "valid": 200,
+      "excluded": 0,
+      "matches": 149,
+      "agreement_percent": 74.5
+    }
+  ],
+  "kappa": [
+    {
+      "annotator_a": "dubchak",
+      "annotator_b": "dan",
+      "valid": 200,
+      "excluded": 0,
+      "matches": 161,
+      "observed_agreement": 0.805,
+      "expected_agreement": 0.035975,
+      "cohen_kappa": 0.7977230880941885
+    },
+    {
+      "annotator_a": "dubchak",
+      "annotator_b": "egor",
+      "valid": 200,
+      "excluded": 0,
+      "matches": 146,
+      "observed_agreement": 0.73,
+      "expected_agreement": 0.03605,
+      "cohen_kappa": 0.7199024845687017
+    },
+    {
+      "annotator_a": "dan",
+      "annotator_b": "egor",
+      "valid": 200,
+      "excluded": 0,
+      "matches": 149,
+      "observed_agreement": 0.745,
+      "expected_agreement": 0.0374,
+      "cohen_kappa": 0.7350924579264492
+    }
+  ]
+}

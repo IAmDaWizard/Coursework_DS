@@ -1,0 +1,70 @@
+{
+  "method": "Paired actor-cluster percentile bootstrap, 2000 draws; mean F1 across 5 fixed models, not an ensemble.",
+  "seed": 42,
+  "groups": [
+    "06",
+    "14",
+    "16",
+    "19",
+    "24"
+  ],
+  "limitation": "Only five actors; intervals are exploratory and do not include training uncertainty.",
+  "comparisons": [
+    {
+      "reference": 1,
+      "variant": 2,
+      "delta_macro_f1": -0.01737665710419317,
+      "ci95_low": -0.02364353109273054,
+      "ci95_high": -0.010376174018438822
+    },
+    {
+      "reference": 1,
+      "variant": 3,
+      "delta_macro_f1": -0.038599034780352426,
+      "ci95_low": -0.04697539589099814,
+      "ci95_high": -0.03287096037475273
+    },
+    {
+      "reference": 1,
+      "variant": 4,
+      "delta_macro_f1": -0.04472202504573558,
+      "ci95_low": -0.04949166336122435,
+      "ci95_high": -0.043090164799969966
+    },
+    {
+      "reference": 1,
+      "variant": 5,
+      "delta_macro_f1": -0.07135343009539191,
+      "ci95_low": -0.07804268527236236,
+      "ci95_high": -0.06828663165197729
+    },
+    {
+      "reference": 1,
+      "variant": 6,
+      "delta_macro_f1": -0.06519045004866703,
+      "ci95_low": -0.077761007289599,
+      "ci95_high": -0.056924642334511166
+    },
+    {
+      "reference": 2,
+      "variant": 3,
+      "delta_macro_f1": -0.021222377676159254,
+      "ci95_low": -0.026501786913997294,
+      "ci95_high": -0.01767058783845011
+    },
+    {
+      "reference": 2,
+      "variant": 4,
+      "delta_macro_f1": -0.02734536794154241,
+      "ci95_low": -0.03506885770390139,
+      "ci95_high": -0.022595177001743016
+    },
+    {
+      "reference": 5,
+      "variant": 6,
+      "delta_macro_f1": 0.006162980046724886,
+      "ci95_low": -7.064660385819321e-05,
+      "ci95_high": 0.01126560898429696
+    }
+  ]
+}

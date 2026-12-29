@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "original_split_files": {
+    "train": 1455,
+    "val": 476,
+    "test": 520
+  },
+  "speakers": {
+    "train": 14,
+    "val": 5,
+    "test": 5
+  },
+  "logmel_features": 2652,
+  "plans_checked": 30,
+  "speaker_overlap": 0,
+  "exact_hash_overlap": 0,
+  "limitation": "No listening validation; checks concern metadata, files and exact WAV hashes."
+}

@@ -1,0 +1,17 @@
+{
+  "run": 55,
+  "lr": 0.0025,
+  "weight_decay": 0.0001,
+  "batch": 64,
+  "dropout": 0.5,
+  "scheduler": "none",
+  "best_epoch": 7,
+  "epochs_run": 11,
+  "updates_at_best": 546,
+  "macro_auc": 0.5976439686506654,
+  "macro_f1": 0.3982398270646161,
+  "micro_f1": 0.4017743979721166,
+  "val_loss": 0.6342122554779053,
+  "seconds": 29.992418333073147,
+  "checkpoint": "/Users/aleksandr/Desktop/Coursework/Voice/data/cnn_grid_pilot_v1/run_055/best_model.pt"
+}

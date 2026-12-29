@@ -1,0 +1,76 @@
+{
+  "seed": 42,
+  "features": [
+    "having_IP_Address",
+    "URL_Length",
+    "Shortining_Service",
+    "having_At_Symbol",
+    "double_slash_redirecting",
+    "Prefix_Suffix",
+    "having_Sub_Domain",
+    "SSLfinal_State",
+    "Domain_registeration_length",
+    "Favicon",
+    "port",
+    "HTTPS_token",
+    "Request_URL",
+    "URL_of_Anchor",
+    "Links_in_tags",
+    "SFH",
+    "Submitting_to_email",
+    "Abnormal_URL",
+    "Redirect",
+    "on_mouseover",
+    "RightClick",
+    "popUpWidnow",
+    "Iframe",
+    "age_of_domain",
+    "DNSRecord",
+    "web_traffic",
+    "Page_Rank",
+    "Google_Index",
+    "Links_pointing_to_page"
+  ],
+  "excluded": [
+    "Statistical_report"
+  ],
+  "input_sha256": {
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/cv5_grouped/development_folds.csv": "8ee19b6d6a68ea4cb580550097e4447a60de4d07e03d12e65fbf76e0f24feeca",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/cv5_grouped/heldout_test.csv": "1f7e7e98b5c2849887fec2577de26ddbdb284040a2bbbbab61514a2149256552",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/splits_60_20_20/enrichment_pending_review.csv": "05b2f14a01a0bd84675727d0034791b35a3b79282797d60a5a4f62121fae7d02"
+  },
+  "removed_development_rows_matching_test": 104,
+  "manual": "Approximate reconstruction, not original observations; same-class donors from fold train only",
+  "retained_manual_columns": [
+    "having_IP_Address",
+    "URL_Length",
+    "Shortining_Service",
+    "having_At_Symbol",
+    "double_slash_redirecting",
+    "Prefix_Suffix",
+    "having_Sub_Domain",
+    "SSLfinal_State",
+    "port",
+    "HTTPS_token",
+    "Redirect",
+    "DNSRecord",
+    "web_traffic",
+    "Page_Rank",
+    "Links_pointing_to_page"
+  ],
+  "collision_policy": "Group identical model features; reject synthetic/manual vectors matching held-out features. No held-out labels used for selection.",
+  "tvae": {
+    "epochs": 300,
+    "batch_size": 256,
+    "embedding_dim": 32,
+    "hidden": [
+      64,
+      64
+    ],
+    "quotas": {
+      "-1": 4898,
+      "1": 6157
+    }
+  },
+  "small_synthetic": "First 44 negative and 56 positive rows, fixed deterministic order"
+}

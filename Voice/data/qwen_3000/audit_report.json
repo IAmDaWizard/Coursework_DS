@@ -1,0 +1,8 @@
+{
+  "total": 3000,
+  "legacy_unrecorded": 2970,
+  "recorded_per_segment": 30,
+  "source_seed_rule": "20261214 + 2*i, 20261215 + 2*i for new files only",
+  "pair_language_counts_preserved": true,
+  "originals_modified": false
+}

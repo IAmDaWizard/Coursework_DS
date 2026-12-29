@@ -1,0 +1,201 @@
+﻿file_name,ravdess_modality_code,ravdess_vocal_channel_code,ravdess_emotion_code,ravdess_intensity_code,ravdess_statement_code,ravdess_repetition_code,actor_id
+external_multilabel_0001_neutral__surprised.wav,03,01,01|08,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp06
+external_multilabel_0002_calm__disgust.wav,03,01,02|07,00,00,00,Berlin EmoDB 2.0:15|AlbEmo v1.0:sp09
+external_multilabel_0003_happy__fearful.wav,03,01,03|06,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp10
+external_multilabel_0004_sad__angry.wav,03,01,04|05,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp02
+external_multilabel_0005_neutral__disgust.wav,03,01,01|07,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp10
+external_multilabel_0006_surprised__fearful.wav,03,01,08|06,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp02
+external_multilabel_0007_calm__angry.wav,03,01,02|05,00,00,00,Berlin EmoDB 2.0:03|AlbEmo v1.0:sp02
+external_multilabel_0008_happy__sad.wav,03,01,03|04,00,00,00,AlbEmo v1.0:sp10|AlbEmo v1.0:sp05
+external_multilabel_0009_neutral__fearful.wav,03,01,01|06,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp08
+external_multilabel_0010_disgust__angry.wav,03,01,07|05,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp04
+external_multilabel_0011_surprised__sad.wav,03,01,08|04,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp01
+external_multilabel_0012_calm__happy.wav,03,01,02|03,00,00,00,Berlin EmoDB 2.0:13|AlbEmo v1.0:sp03
+external_multilabel_0013_neutral__angry.wav,03,01,01|05,00,00,00,AlbEmo v1.0:sp10|AlbEmo v1.0:sp07
+external_multilabel_0014_fearful__sad.wav,03,01,06|04,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp04
+external_multilabel_0015_disgust__happy.wav,03,01,07|03,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp10
+external_multilabel_0016_surprised__calm.wav,03,01,08|02,00,00,00,AlbEmo v1.0:sp05|Berlin EmoDB 2.0:12
+external_multilabel_0017_neutral__sad.wav,03,01,01|04,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp09
+external_multilabel_0018_angry__happy.wav,03,01,05|03,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp03
+external_multilabel_0019_fearful__calm.wav,03,01,06|02,00,00,00,AlbEmo v1.0:sp06|Berlin EmoDB 2.0:11
+external_multilabel_0020_disgust__surprised.wav,03,01,07|08,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp02
+external_multilabel_0021_neutral__happy.wav,03,01,01|03,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp05
+external_multilabel_0022_sad__calm.wav,03,01,04|02,00,00,00,AlbEmo v1.0:sp03|Berlin EmoDB 2.0:14
+external_multilabel_0023_angry__surprised.wav,03,01,05|08,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp10
+external_multilabel_0024_fearful__disgust.wav,03,01,06|07,00,00,00,AlbEmo v1.0:sp10|AlbEmo v1.0:sp07
+external_multilabel_0025_neutral__calm.wav,03,01,01|02,00,00,00,AlbEmo v1.0:sp08|Berlin EmoDB 2.0:08
+external_multilabel_0026_happy__surprised.wav,03,01,03|08,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp09
+external_multilabel_0027_sad__disgust.wav,03,01,04|07,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp04
+external_multilabel_0028_angry__fearful.wav,03,01,05|06,00,00,00,AlbEmo v1.0:sp04|AlbEmo v1.0:sp10
+external_multilabel_0029_neutral__surprised.wav,03,01,01|08,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp03
+external_multilabel_0030_calm__disgust.wav,03,01,02|07,00,00,00,Berlin EmoDB 2.0:16|AlbEmo v1.0:sp03
+external_multilabel_0031_happy__fearful.wav,03,01,03|06,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp02
+external_multilabel_0032_sad__angry.wav,03,01,04|05,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp09
+external_multilabel_0033_neutral__disgust.wav,03,01,01|07,00,00,00,AlbEmo v1.0:sp10|AlbEmo v1.0:sp04
+external_multilabel_0034_surprised__fearful.wav,03,01,08|06,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp05
+external_multilabel_0035_calm__angry.wav,03,01,02|05,00,00,00,Berlin EmoDB 2.0:03|AlbEmo v1.0:sp05
+external_multilabel_0036_happy__sad.wav,03,01,03|04,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp02
+external_multilabel_0037_neutral__fearful.wav,03,01,01|06,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp02
+external_multilabel_0038_disgust__angry.wav,03,01,07|05,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp05
+external_multilabel_0039_surprised__sad.wav,03,01,08|04,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp10
+external_multilabel_0040_calm__happy.wav,03,01,02|03,00,00,00,Berlin EmoDB 2.0:15|AlbEmo v1.0:sp09
+external_multilabel_0041_neutral__angry.wav,03,01,01|05,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp01
+external_multilabel_0042_fearful__sad.wav,03,01,06|04,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp04
+external_multilabel_0043_disgust__happy.wav,03,01,07|03,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp04
+external_multilabel_0044_surprised__calm.wav,03,01,08|02,00,00,00,AlbEmo v1.0:sp05|Berlin EmoDB 2.0:12
+external_multilabel_0045_neutral__sad.wav,03,01,01|04,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp06
+external_multilabel_0046_angry__happy.wav,03,01,05|03,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp04
+external_multilabel_0047_fearful__calm.wav,03,01,06|02,00,00,00,AlbEmo v1.0:sp06|Berlin EmoDB 2.0:08
+external_multilabel_0048_disgust__surprised.wav,03,01,07|08,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp01
+external_multilabel_0049_neutral__happy.wav,03,01,01|03,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp08
+external_multilabel_0050_sad__calm.wav,03,01,04|02,00,00,00,AlbEmo v1.0:sp10|Berlin EmoDB 2.0:13
+external_multilabel_0051_angry__surprised.wav,03,01,05|08,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp04
+external_multilabel_0052_fearful__disgust.wav,03,01,06|07,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp04
+external_multilabel_0053_neutral__calm.wav,03,01,01|02,00,00,00,AlbEmo v1.0:sp10|Berlin EmoDB 2.0:11
+external_multilabel_0054_happy__surprised.wav,03,01,03|08,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp04
+external_multilabel_0055_sad__disgust.wav,03,01,04|07,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp09
+external_multilabel_0056_angry__fearful.wav,03,01,05|06,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp01
+external_multilabel_0057_neutral__surprised.wav,03,01,01|08,00,00,00,AlbEmo v1.0:sp10|AlbEmo v1.0:sp03
+external_multilabel_0058_calm__disgust.wav,03,01,02|07,00,00,00,Berlin EmoDB 2.0:09|AlbEmo v1.0:sp01
+external_multilabel_0059_happy__fearful.wav,03,01,03|06,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp04
+external_multilabel_0060_sad__angry.wav,03,01,04|05,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp03
+external_multilabel_0061_neutral__disgust.wav,03,01,01|07,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp10
+external_multilabel_0062_surprised__fearful.wav,03,01,08|06,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp04
+external_multilabel_0063_calm__angry.wav,03,01,02|05,00,00,00,Berlin EmoDB 2.0:16|AlbEmo v1.0:sp01
+external_multilabel_0064_happy__sad.wav,03,01,03|04,00,00,00,AlbEmo v1.0:sp04|AlbEmo v1.0:sp01
+external_multilabel_0065_neutral__fearful.wav,03,01,01|06,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp04
+external_multilabel_0066_disgust__angry.wav,03,01,07|05,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp07
+external_multilabel_0067_surprised__sad.wav,03,01,08|04,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp01
+external_multilabel_0068_calm__happy.wav,03,01,02|03,00,00,00,Berlin EmoDB 2.0:12|AlbEmo v1.0:sp05
+external_multilabel_0069_neutral__angry.wav,03,01,01|05,00,00,00,AlbEmo v1.0:sp04|AlbEmo v1.0:sp05
+external_multilabel_0070_fearful__sad.wav,03,01,06|04,00,00,00,AlbEmo v1.0:sp04|AlbEmo v1.0:sp07
+external_multilabel_0071_disgust__happy.wav,03,01,07|03,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp01
+external_multilabel_0072_surprised__calm.wav,03,01,08|02,00,00,00,AlbEmo v1.0:sp05|Berlin EmoDB 2.0:15
+external_multilabel_0073_neutral__sad.wav,03,01,01|04,00,00,00,AlbEmo v1.0:sp04|AlbEmo v1.0:sp01
+external_multilabel_0074_angry__happy.wav,03,01,05|03,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp09
+external_multilabel_0075_fearful__calm.wav,03,01,06|02,00,00,00,AlbEmo v1.0:sp03|Berlin EmoDB 2.0:12
+external_multilabel_0076_disgust__surprised.wav,03,01,07|08,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp04
+external_multilabel_0077_neutral__happy.wav,03,01,01|03,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp04
+external_multilabel_0078_sad__calm.wav,03,01,04|02,00,00,00,AlbEmo v1.0:sp08|Berlin EmoDB 2.0:12
+external_multilabel_0079_angry__surprised.wav,03,01,05|08,00,00,00,AlbEmo v1.0:sp04|AlbEmo v1.0:sp08
+external_multilabel_0080_fearful__disgust.wav,03,01,06|07,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp06
+external_multilabel_0081_neutral__calm.wav,03,01,01|02,00,00,00,AlbEmo v1.0:sp09|Berlin EmoDB 2.0:11
+external_multilabel_0082_happy__surprised.wav,03,01,03|08,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp02
+external_multilabel_0083_sad__disgust.wav,03,01,04|07,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp08
+external_multilabel_0084_angry__fearful.wav,03,01,05|06,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp04
+external_multilabel_0085_neutral__surprised.wav,03,01,01|08,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp09
+external_multilabel_0086_calm__disgust.wav,03,01,02|07,00,00,00,Berlin EmoDB 2.0:14|AlbEmo v1.0:sp03
+external_multilabel_0087_happy__fearful.wav,03,01,03|06,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp07
+external_multilabel_0088_sad__angry.wav,03,01,04|05,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp07
+external_multilabel_0089_neutral__disgust.wav,03,01,01|07,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp06
+external_multilabel_0090_surprised__fearful.wav,03,01,08|06,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp07
+external_multilabel_0091_calm__angry.wav,03,01,02|05,00,00,00,Berlin EmoDB 2.0:13|AlbEmo v1.0:sp09
+external_multilabel_0092_happy__sad.wav,03,01,03|04,00,00,00,AlbEmo v1.0:sp10|AlbEmo v1.0:sp01
+external_multilabel_0093_neutral__fearful.wav,03,01,01|06,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp03
+external_multilabel_0094_disgust__angry.wav,03,01,07|05,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp01
+external_multilabel_0095_surprised__sad.wav,03,01,08|04,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp02
+external_multilabel_0096_calm__happy.wav,03,01,02|03,00,00,00,Berlin EmoDB 2.0:16|AlbEmo v1.0:sp10
+external_multilabel_0097_neutral__angry.wav,03,01,01|05,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp06
+external_multilabel_0098_fearful__sad.wav,03,01,06|04,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp10
+external_multilabel_0099_disgust__happy.wav,03,01,07|03,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp06
+external_multilabel_0100_surprised__calm.wav,03,01,08|02,00,00,00,AlbEmo v1.0:sp10|Berlin EmoDB 2.0:15
+external_multilabel_0101_neutral__sad.wav,03,01,01|04,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp10
+external_multilabel_0102_angry__happy.wav,03,01,05|03,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp07
+external_multilabel_0103_fearful__calm.wav,03,01,06|02,00,00,00,AlbEmo v1.0:sp02|Berlin EmoDB 2.0:13
+external_multilabel_0104_disgust__surprised.wav,03,01,07|08,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp02
+external_multilabel_0105_neutral__happy.wav,03,01,01|03,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp07
+external_multilabel_0106_sad__calm.wav,03,01,04|02,00,00,00,AlbEmo v1.0:sp10|Berlin EmoDB 2.0:09
+external_multilabel_0107_angry__surprised.wav,03,01,05|08,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp08
+external_multilabel_0108_fearful__disgust.wav,03,01,06|07,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp10
+external_multilabel_0109_neutral__calm.wav,03,01,01|02,00,00,00,AlbEmo v1.0:sp05|Berlin EmoDB 2.0:16
+external_multilabel_0110_happy__surprised.wav,03,01,03|08,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp07
+external_multilabel_0111_sad__disgust.wav,03,01,04|07,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp08
+external_multilabel_0112_angry__fearful.wav,03,01,05|06,00,00,00,AlbEmo v1.0:sp10|AlbEmo v1.0:sp01
+external_multilabel_0113_neutral__surprised.wav,03,01,01|08,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp03
+external_multilabel_0114_calm__disgust.wav,03,01,02|07,00,00,00,Berlin EmoDB 2.0:14|AlbEmo v1.0:sp04
+external_multilabel_0115_happy__fearful.wav,03,01,03|06,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp10
+external_multilabel_0116_sad__angry.wav,03,01,04|05,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp05
+external_multilabel_0117_neutral__disgust.wav,03,01,01|07,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp05
+external_multilabel_0118_surprised__fearful.wav,03,01,08|06,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp02
+external_multilabel_0119_calm__angry.wav,03,01,02|05,00,00,00,Berlin EmoDB 2.0:14|AlbEmo v1.0:sp04
+external_multilabel_0120_happy__sad.wav,03,01,03|04,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp03
+external_multilabel_0121_neutral__fearful.wav,03,01,01|06,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp06
+external_multilabel_0122_disgust__angry.wav,03,01,07|05,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp09
+external_multilabel_0123_surprised__sad.wav,03,01,08|04,00,00,00,AlbEmo v1.0:sp10|AlbEmo v1.0:sp08
+external_multilabel_0124_calm__happy.wav,03,01,02|03,00,00,00,Berlin EmoDB 2.0:12|AlbEmo v1.0:sp09
+external_multilabel_0125_neutral__angry.wav,03,01,01|05,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp03
+external_multilabel_0126_fearful__sad.wav,03,01,06|04,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp04
+external_multilabel_0127_disgust__happy.wav,03,01,07|03,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp10
+external_multilabel_0128_surprised__calm.wav,03,01,08|02,00,00,00,AlbEmo v1.0:sp04|Berlin EmoDB 2.0:15
+external_multilabel_0129_neutral__sad.wav,03,01,01|04,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp05
+external_multilabel_0130_angry__happy.wav,03,01,05|03,00,00,00,AlbEmo v1.0:sp10|AlbEmo v1.0:sp06
+external_multilabel_0131_fearful__calm.wav,03,01,06|02,00,00,00,AlbEmo v1.0:sp01|Berlin EmoDB 2.0:14
+external_multilabel_0132_disgust__surprised.wav,03,01,07|08,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp06
+external_multilabel_0133_neutral__happy.wav,03,01,01|03,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp08
+external_multilabel_0134_sad__calm.wav,03,01,04|02,00,00,00,AlbEmo v1.0:sp06|Berlin EmoDB 2.0:03
+external_multilabel_0135_angry__surprised.wav,03,01,05|08,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp05
+external_multilabel_0136_fearful__disgust.wav,03,01,06|07,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp02
+external_multilabel_0137_neutral__calm.wav,03,01,01|02,00,00,00,AlbEmo v1.0:sp06|Berlin EmoDB 2.0:08
+external_multilabel_0138_happy__surprised.wav,03,01,03|08,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp06
+external_multilabel_0139_sad__disgust.wav,03,01,04|07,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp05
+external_multilabel_0140_angry__fearful.wav,03,01,05|06,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp01
+external_multilabel_0141_neutral__surprised.wav,03,01,01|08,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp08
+external_multilabel_0142_calm__disgust.wav,03,01,02|07,00,00,00,Berlin EmoDB 2.0:10|AlbEmo v1.0:sp10
+external_multilabel_0143_happy__fearful.wav,03,01,03|06,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp07
+external_multilabel_0144_sad__angry.wav,03,01,04|05,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp08
+external_multilabel_0145_neutral__disgust.wav,03,01,01|07,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp07
+external_multilabel_0146_surprised__fearful.wav,03,01,08|06,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp09
+external_multilabel_0147_calm__angry.wav,03,01,02|05,00,00,00,Berlin EmoDB 2.0:13|AlbEmo v1.0:sp09
+external_multilabel_0148_happy__sad.wav,03,01,03|04,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp07
+external_multilabel_0149_neutral__fearful.wav,03,01,01|06,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp05
+external_multilabel_0150_disgust__angry.wav,03,01,07|05,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp02
+external_multilabel_0151_surprised__sad.wav,03,01,08|04,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp08
+external_multilabel_0152_calm__happy.wav,03,01,02|03,00,00,00,Berlin EmoDB 2.0:16|AlbEmo v1.0:sp08
+external_multilabel_0153_neutral__angry.wav,03,01,01|05,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp10
+external_multilabel_0154_fearful__sad.wav,03,01,06|04,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp04
+external_multilabel_0155_disgust__happy.wav,03,01,07|03,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp10
+external_multilabel_0156_surprised__calm.wav,03,01,08|02,00,00,00,AlbEmo v1.0:sp04|Berlin EmoDB 2.0:09
+external_multilabel_0157_neutral__sad.wav,03,01,01|04,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp04
+external_multilabel_0158_angry__happy.wav,03,01,05|03,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp01
+external_multilabel_0159_fearful__calm.wav,03,01,06|02,00,00,00,AlbEmo v1.0:sp08|Berlin EmoDB 2.0:09
+external_multilabel_0160_disgust__surprised.wav,03,01,07|08,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp01
+external_multilabel_0161_neutral__happy.wav,03,01,01|03,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp07
+external_multilabel_0162_sad__calm.wav,03,01,04|02,00,00,00,AlbEmo v1.0:sp03|Berlin EmoDB 2.0:15
+external_multilabel_0163_angry__surprised.wav,03,01,05|08,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp05
+external_multilabel_0164_fearful__disgust.wav,03,01,06|07,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp02
+external_multilabel_0165_neutral__calm.wav,03,01,01|02,00,00,00,AlbEmo v1.0:sp06|Berlin EmoDB 2.0:13
+external_multilabel_0166_happy__surprised.wav,03,01,03|08,00,00,00,AlbEmo v1.0:sp04|AlbEmo v1.0:sp06
+external_multilabel_0167_sad__disgust.wav,03,01,04|07,00,00,00,AlbEmo v1.0:sp04|AlbEmo v1.0:sp07
+external_multilabel_0168_angry__fearful.wav,03,01,05|06,00,00,00,AlbEmo v1.0:sp10|AlbEmo v1.0:sp08
+external_multilabel_0169_neutral__surprised.wav,03,01,01|08,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp03
+external_multilabel_0170_calm__disgust.wav,03,01,02|07,00,00,00,Berlin EmoDB 2.0:03|AlbEmo v1.0:sp06
+external_multilabel_0171_happy__fearful.wav,03,01,03|06,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp08
+external_multilabel_0172_sad__angry.wav,03,01,04|05,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp08
+external_multilabel_0173_neutral__disgust.wav,03,01,01|07,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp01
+external_multilabel_0174_surprised__fearful.wav,03,01,08|06,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp07
+external_multilabel_0175_calm__angry.wav,03,01,02|05,00,00,00,Berlin EmoDB 2.0:16|AlbEmo v1.0:sp04
+external_multilabel_0176_happy__sad.wav,03,01,03|04,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp03
+external_multilabel_0177_neutral__fearful.wav,03,01,01|06,00,00,00,AlbEmo v1.0:sp08|AlbEmo v1.0:sp10
+external_multilabel_0178_disgust__angry.wav,03,01,07|05,00,00,00,AlbEmo v1.0:sp06|AlbEmo v1.0:sp03
+external_multilabel_0179_surprised__sad.wav,03,01,08|04,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp02
+external_multilabel_0180_calm__happy.wav,03,01,02|03,00,00,00,Berlin EmoDB 2.0:03|AlbEmo v1.0:sp09
+external_multilabel_0181_neutral__angry.wav,03,01,01|05,00,00,00,AlbEmo v1.0:sp04|AlbEmo v1.0:sp07
+external_multilabel_0182_fearful__sad.wav,03,01,06|04,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp09
+external_multilabel_0183_disgust__happy.wav,03,01,07|03,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp09
+external_multilabel_0184_surprised__calm.wav,03,01,08|02,00,00,00,AlbEmo v1.0:sp07|Berlin EmoDB 2.0:08
+external_multilabel_0185_neutral__sad.wav,03,01,01|04,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp08
+external_multilabel_0186_angry__happy.wav,03,01,05|03,00,00,00,AlbEmo v1.0:sp04|AlbEmo v1.0:sp08
+external_multilabel_0187_fearful__calm.wav,03,01,06|02,00,00,00,AlbEmo v1.0:sp09|Berlin EmoDB 2.0:10
+external_multilabel_0188_disgust__surprised.wav,03,01,07|08,00,00,00,AlbEmo v1.0:sp02|AlbEmo v1.0:sp10
+external_multilabel_0189_neutral__happy.wav,03,01,01|03,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp02
+external_multilabel_0190_sad__calm.wav,03,01,04|02,00,00,00,AlbEmo v1.0:sp06|Berlin EmoDB 2.0:10
+external_multilabel_0191_angry__surprised.wav,03,01,05|08,00,00,00,AlbEmo v1.0:sp01|AlbEmo v1.0:sp04
+external_multilabel_0192_fearful__disgust.wav,03,01,06|07,00,00,00,AlbEmo v1.0:sp07|AlbEmo v1.0:sp01
+external_multilabel_0193_neutral__calm.wav,03,01,01|02,00,00,00,AlbEmo v1.0:sp01|Berlin EmoDB 2.0:03
+external_multilabel_0194_happy__surprised.wav,03,01,03|08,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp02
+external_multilabel_0195_sad__disgust.wav,03,01,04|07,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp06
+external_multilabel_0196_angry__fearful.wav,03,01,05|06,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp10
+external_multilabel_0197_neutral__surprised.wav,03,01,01|08,00,00,00,AlbEmo v1.0:sp05|AlbEmo v1.0:sp02
+external_multilabel_0198_calm__disgust.wav,03,01,02|07,00,00,00,Berlin EmoDB 2.0:12|AlbEmo v1.0:sp08
+external_multilabel_0199_happy__fearful.wav,03,01,03|06,00,00,00,AlbEmo v1.0:sp03|AlbEmo v1.0:sp06
+external_multilabel_0200_sad__angry.wav,03,01,04|05,00,00,00,AlbEmo v1.0:sp09|AlbEmo v1.0:sp06
