@@ -1,3 +1,4 @@
+import os
 """Compute pre-adjudication pairwise agreement from recovered independent votes."""
 import csv
 import json
@@ -5,7 +6,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-DIR = Path('/Users/aleksandr/Desktop/Coursework/Voice/data/annotation_agreement')
+DIR = (Path(os.environ.get('COURSEWORK_ROOT', Path(__file__).resolve().parents[2])) / 'Voice/data/annotation_agreement')
 
 
 def normalize(value):

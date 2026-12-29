@@ -1,15 +1,16 @@
 """Build slide-14 comparison from frozen results; no training or evaluation."""
 import csv
+import os
 import hashlib
 import json
 import statistics as st
 import sys
 from pathlib import Path
 
-BASE=Path('/Users/aleksandr/Desktop/Coursework')
+BASE=Path(os.environ.get('COURSEWORK_ROOT', Path(__file__).resolve().parents[1])).expanduser().resolve()
 VOICE=BASE/'Voice/data'; AUDIO=VOICE/'cnn_cv_selected34_v1'; AT=AUDIO/'final_test'
 PH=BASE/'Phishing_Enrichment/data'; TAB=PH/'catboost_seed44_v1'
-OUT=BASE/'final_comparison_slide14'
+OUT=Path(os.environ.get('COMPARISON_OUT', BASE/'final_comparison_slide14'))
 NAMES=['Исходный','+ ручное','+ малая синтетика','+ ручное + малая синтетика',
        '+ полная синтетика','+ ручное + полная синтетика']
 
@@ -97,7 +98,7 @@ Test: {len(ttest)} строк, {groups(ttest)} уникальных вектор
 ## Интерпретация и ограничения
 
 - Сравнивайте варианты внутри одной задачи, на одинаковых отложенных примерах. Контроль объёма: варианты 2 и 3 добавляют одинаковое число примеров. Полная синтетика добавляет больше данных, поэтому эффекты объёма и способа смешаны.
-- Аудио: групповой bootstrap по пяти тестовым актёрам есть в `final_test/paired_bootstrap.json`; интервалы ориентировочные, модели фиксированы. Для сайтов независимость по доменам и парный групповой bootstrap не подтверждены.
+- Аудио: групповой bootstrap по пяти тестовым актёрам есть в `final_test/paired_bootstrap.json`. Для CatBoost выполнен парный bootstrap по 1 152 группам одинаковых признаков: `Phishing_Enrichment/data/catboost_seed44_v1/paired_bootstrap/`. В обоих расчётах 2 000 повторов и фиксированные модели; независимость табличных групп по доменам не подтверждена.
 - Для CV SD описывает разброс зависимых фолдов. Многократный подбор на данных разработки может давать оптимистичную оценку CV.
 - При реальном применении ручное пополнение оценивают на независимой целевой разметке; синтетику добавляют при подтверждённом выигрыше на целевых данных или устойчивости с учётом затрат. Совместный вариант оправдан только при дополнительном выигрыше относительно более простого.
 - Полные времена ручного сбора, разметки и генерации не зафиксированы: приведённое время не включает их. Неизвестные затраты не оценивались задним числом. Для 2970 аудиофайлов seed генерации не записан; это ограничение воспроизводимости синтеза, а не seed обучения.

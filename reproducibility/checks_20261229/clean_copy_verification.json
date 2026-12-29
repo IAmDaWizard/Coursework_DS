@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "rows": 12,
+  "values_checked": 48,
+  "scope": "Saved evaluation metrics to summaries; no model fitting or fresh inference.",
+  "input_sha256": {
+    "Voice/data/cnn_cv_selected34_v1/fold_metrics.csv": "4aba041f44fa57d4581c030c9701f5703ec1240c5feb2a449c554ac5c6a793c1",
+    "Voice/data/cnn_cv_selected34_v1/final_test/test_metrics.csv": "2a203b08fa630ace0d1447cb17d5d944010ff18282348f87ad3868caeebb306a",
+    "Phishing_Enrichment/data/catboost_seed44_v1/validation_metrics.csv": "4fa2b495348722ee356f3da7ad657a6f6d07f31bf2c71206b19203afc730a583",
+    "Phishing_Enrichment/data/catboost_seed44_v1/test_metrics.csv": "7963b7e3da83121694432e305f3df61ec0159e08b8b9ada7046832dd3f3bb30b"
+  }
+}

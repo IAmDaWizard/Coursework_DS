@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "fresh_inference": true,
+  "models": 30,
+  "test_rows": 2211,
+  "groups": 1152,
+  "bootstrap_draws": 2000,
+  "comparisons_exact_match": true,
+  "fitting": false
+}

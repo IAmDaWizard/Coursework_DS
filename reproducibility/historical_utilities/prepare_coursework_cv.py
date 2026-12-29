@@ -1,8 +1,9 @@
+import os
 from pathlib import Path
 import csv, json, random, hashlib
 from collections import defaultdict, Counter
 
-BASE = Path('/Users/aleksandr/Desktop/Coursework')
+BASE = Path(os.environ.get('COURSEWORK_ROOT', Path(__file__).resolve().parents[2]))
 SEED = 42
 
 def read(p):

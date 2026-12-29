@@ -1,5 +1,6 @@
 """CNN from scratch, original RAVDESS only. Inner speaker split, no outer test."""
 from pathlib import Path
+import os
 import csv, json, random, hashlib, time, platform, resource
 import numpy as np
 import torch
@@ -7,7 +8,7 @@ from torch import nn
 from torch.utils.data import TensorDataset, DataLoader
 from sklearn.metrics import f1_score, roc_auc_score
 
-DATA=Path('/Users/aleksandr/Desktop/Coursework/Voice/data')
+DATA=Path(os.environ.get('VOICE_DATA_ROOT', Path(os.environ.get('COURSEWORK_ROOT', Path(__file__).resolve().parents[2])) / 'Voice/data')).expanduser().resolve()
 OUT=DATA/'cnn_pilot_v1'
 SEED=42
 CONFIG=dict(seed=SEED,epochs=15,batch_size=16,lr=.001,weight_decay=.0001,dropout=.3,patience=4,threshold=.5,shape=[64,96],threads=4)

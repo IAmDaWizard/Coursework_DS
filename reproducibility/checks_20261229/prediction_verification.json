@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "cnn_test_evaluations": 30,
+  "catboost_validation_evaluations": 30,
+  "cnn_actor_bootstrap": "exact match, 2000 draws",
+  "scope": "Saved predictions, no model fitting"
+}

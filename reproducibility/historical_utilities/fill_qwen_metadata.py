@@ -1,6 +1,7 @@
+import os
 from pathlib import Path
 import csv, shutil
-p = Path('/Users/aleksandr/Desktop/Coursework/Voice/data/qwen_synthetic')
+p = (Path(os.environ.get('COURSEWORK_ROOT', Path(__file__).resolve().parents[2])) / 'Voice/data/qwen_synthetic')
 f = p/'labels.csv'
 backup = p/'labels_before_metadata_fill.csv'
 if backup.exists():

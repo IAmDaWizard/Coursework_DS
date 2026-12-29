@@ -1,0 +1,159 @@
+{
+  "method": "Paired percentile bootstrap of exact feature-vector groups; mean F1 across 5 fixed models",
+  "draws": 2000,
+  "seed": 42,
+  "test_rows": 2211,
+  "groups": 1152,
+  "threshold": 0.5,
+  "positive_class": -1,
+  "point_f1": [
+    0.938008920222007,
+    0.9355934321091116,
+    0.9391363524647179,
+    0.9364682846894242,
+    0.9297673104971823,
+    0.9322909349477145
+  ],
+  "comparisons": [
+    {
+      "reference": 1,
+      "variant": 2,
+      "delta_f1": -0.002415488112895381,
+      "ci95_low": -0.00711659922185712,
+      "ci95_high": 0.0022123404374696657
+    },
+    {
+      "reference": 1,
+      "variant": 3,
+      "delta_f1": 0.0011274322427109462,
+      "ci95_low": -0.0027831077668048986,
+      "ci95_high": 0.005564921279277102
+    },
+    {
+      "reference": 1,
+      "variant": 4,
+      "delta_f1": -0.001540635532582768,
+      "ci95_low": -0.006368336509983946,
+      "ci95_high": 0.003340739003359147
+    },
+    {
+      "reference": 1,
+      "variant": 5,
+      "delta_f1": -0.008241609724824683,
+      "ci95_low": -0.016281173416643476,
+      "ci95_high": -0.0012981598567147722
+    },
+    {
+      "reference": 1,
+      "variant": 6,
+      "delta_f1": -0.005717985274292459,
+      "ci95_low": -0.012826871270436763,
+      "ci95_high": 0.0007235364388491473
+    },
+    {
+      "reference": 2,
+      "variant": 3,
+      "delta_f1": 0.003542920355606327,
+      "ci95_low": -0.0003461738539390857,
+      "ci95_high": 0.007664038407390864
+    },
+    {
+      "reference": 2,
+      "variant": 4,
+      "delta_f1": 0.0008748525803126128,
+      "ci95_low": -0.0030304332810948465,
+      "ci95_high": 0.004813599877272059
+    },
+    {
+      "reference": 2,
+      "variant": 5,
+      "delta_f1": -0.0058261216119293024,
+      "ci95_low": -0.01342800923067049,
+      "ci95_high": 0.0007204832726660727
+    },
+    {
+      "reference": 2,
+      "variant": 6,
+      "delta_f1": -0.0033024971613970777,
+      "ci95_low": -0.009884098673615593,
+      "ci95_high": 0.0030539618090309633
+    },
+    {
+      "reference": 3,
+      "variant": 4,
+      "delta_f1": -0.0026680677752937143,
+      "ci95_low": -0.005827755029292295,
+      "ci95_high": 0.0004373583866086483
+    },
+    {
+      "reference": 3,
+      "variant": 5,
+      "delta_f1": -0.00936904196753563,
+      "ci95_low": -0.01888820486674946,
+      "ci95_high": -0.0015706613956411643
+    },
+    {
+      "reference": 3,
+      "variant": 6,
+      "delta_f1": -0.006845417517003405,
+      "ci95_low": -0.01496038459909759,
+      "ci95_high": 0.0005031349559346595
+    },
+    {
+      "reference": 4,
+      "variant": 5,
+      "delta_f1": -0.006700974192241915,
+      "ci95_low": -0.016156598520531765,
+      "ci95_high": 0.0007108597607476941
+    },
+    {
+      "reference": 4,
+      "variant": 6,
+      "delta_f1": -0.0041773497417096905,
+      "ci95_low": -0.01185344387204837,
+      "ci95_high": 0.0029038300149334326
+    },
+    {
+      "reference": 5,
+      "variant": 6,
+      "delta_f1": 0.0025236244505322247,
+      "ci95_low": -0.0006427832590862298,
+      "ci95_high": 0.005971311066832815
+    }
+  ],
+  "limitation": "Feature groups are not verified independent domains. Intervals are exploratory, conditional on fixed models; no training uncertainty. Test was previously inspected.",
+  "input_sha256": {
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/training_ready_v2/heldout_test.csv": "82e7d03a80e8f6ea59b592474b12ab40cb8ac5b6863c47e8213857048e8b792c",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/protocol.json": "8c1f2783af885e52702054d17228d19ee57ff9c5ba7f2f01c17571a756c6964a",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_1_experiment_1/model.cbm": "68ee3832649c313c61050233e1e5c6c340f2521304a70e65500aa12de03c2548",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_2_experiment_1/model.cbm": "6c033d3890e5ea4d19994622627415786d7e67c892246368a8832b16acc9ca89",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_3_experiment_1/model.cbm": "fd3ed19b47fb4cd2dffb2259639fde33d7ded1755d0c531a0ea7a835237223fe",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_4_experiment_1/model.cbm": "fbe6c50307b829ee642ecad635628ea63c779803379de9918edbbaa5e0837744",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_5_experiment_1/model.cbm": "d2bbc639219b5284b94ffdf3fbc31e8005f819a1537ddd9871b25fe450cf4970",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_1_experiment_2/model.cbm": "fb596137b6539e18c47545d66f3462163a6fa9bb2fd4521b7dd17b765cf05841",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_2_experiment_2/model.cbm": "2dac67ca3e5130762ea69fdb805bbefeb9290c68d15db4496e8f705ffdfd0ac0",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_3_experiment_2/model.cbm": "83f2f077ff4a09492a89fb86a5aabec0398a3c00d622512d254067f2b48fc572",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_4_experiment_2/model.cbm": "fb64f85fd0b645e19ba5ff29cdcd3cb3ae685fd88a3d30b3f4a3593d61773111",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_5_experiment_2/model.cbm": "3cf3e083163b2024e7daf0c214c1c0423baf63daccf2e37d77b5f79f802b2143",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_1_experiment_3/model.cbm": "5f0b5841e46e01014b2bebbf7e1cedec45947a811293da12aa565e4466d25f28",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_2_experiment_3/model.cbm": "1e918b455744a363866bf1c7ecc4c6c40f5c60053320202dbfbceb68ad1d4f90",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_3_experiment_3/model.cbm": "d7f22fefc10568e9c8bd5dc64136fa3e4081b82c3e72659bdb1df88262bfe9c0",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_4_experiment_3/model.cbm": "d1316adc6b64868b3092d9de96cdbea534bfb0b75418e16bd233767eca09f214",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_5_experiment_3/model.cbm": "fe97c1cc26d350cdd8bba5f1edd8f98ba49847d93939db63fba3b02c9964f643",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_1_experiment_4/model.cbm": "e264160e39d08590f7a6e08e863afc4a308b1dca6031237a876f481b9b59ee94",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_2_experiment_4/model.cbm": "86b3225fc197705e1db3eafd6b964b4dca8023fc871bef31bd11aefd5c8caa7b",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_3_experiment_4/model.cbm": "263c67f6ed5bd5b265b1e47541cfd8355a12f7bf3c0deabdedd7ed4d25a93c6f",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_4_experiment_4/model.cbm": "a3f9544c6871cdc0df69618e9b291002d49739537627ec14013297994b681c34",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_5_experiment_4/model.cbm": "fa707706321db7a0269717c64143466d805966ff48cb1e20ee993cb6cff4913e",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_1_experiment_5/model.cbm": "36ae432300dad081b095d420a12a64fc15d98be48493435f296c578ab1039066",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_2_experiment_5/model.cbm": "a7014feff489ff3c102d8cc09e9d4f08d3163b36d14ec8de1b896009be008bce",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_3_experiment_5/model.cbm": "1500a876687566eff96bd4f59be0f972a6c76bb1a19d4d9d3315beebe044e69f",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_4_experiment_5/model.cbm": "57551a630f8bd96be46e8f0d77e97770324426298f8c3a1bc567b410eb73843c",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_5_experiment_5/model.cbm": "07d9838ab2ffd16ce74318d2b39288755cd37a8a292f4d5015553a5c843dc4e6",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_1_experiment_6/model.cbm": "8750a435c4f9dbdc65063a5b2a0a534ad3d79e3c3401d31736572c7530ec5f84",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_2_experiment_6/model.cbm": "60dc7e5b54f7ebf0b4c50192d19b372a3606dfd954b59975b6028fa98ac70be9",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_3_experiment_6/model.cbm": "727b3f390b936acade7f9917dec4bbf01c6d87e6f99eb8ed78152403250530b8",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_4_experiment_6/model.cbm": "46a7b97a016af01bcd76da0c19f0fd56f6e2ebcd36c070e2ca2a7e0e28448b89",
+    "/Users/aleksandr/Desktop/Coursework/Phishing_Enrichment/data/catboost_seed44_v1/fold_5_experiment_6/model.cbm": "3d55c5bed4480bd6dcd8b3a8008dea553871d2f09f00ea74c42f3d96c5581bff"
+  }
+}

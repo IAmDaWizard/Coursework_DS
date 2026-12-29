@@ -1,7 +1,8 @@
+import os
 from pathlib import Path
 import csv, json
 from collections import Counter
-root=Path('/Users/aleksandr/Desktop/Coursework/Voice')
+root=(Path(os.environ.get('COURSEWORK_ROOT', Path(__file__).resolve().parents[2])) / 'Voice')
 out=root/'data/annotation_agreement'
 def read(p):
     with p.open(encoding='utf-8-sig',newline='') as f:
@@ -11,8 +12,8 @@ ref={r['original_file_name']:r['emotion_code_1']+'|'+r['emotion_code_2'] for r i
 def ann(p):
     return {r['file_name']:r['ravdess_emotion_code'] for r in read(p)}
 data={'source_reference':ref,
-      'egor':ann(Path('/Users/aleksandr/Downloads/labels_egor.csv')),
-      'dan':ann(Path('/Users/aleksandr/Downloads/labels_dan.csv'))}
+      'egor':ann((Path(os.environ.get('COURSEWORK_IMPORTS_DIR', Path(__file__).resolve().parents[2] / 'imports')) / 'labels_egor.csv')),
+      'dan':ann((Path(os.environ.get('COURSEWORK_IMPORTS_DIR', Path(__file__).resolve().parents[2] / 'imports')) / 'labels_dan.csv'))}
 codes={f'{i:02}' for i in range(1,9)}
 def normalize(s):
     parts=s.split('|')

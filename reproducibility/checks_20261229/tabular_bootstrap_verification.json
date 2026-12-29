@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "comparisons": 15,
+  "input_hashes": 32,
+  "scope": "Recalculated percentiles from 2000 saved draws and verified test/model hashes. Not fresh inference or resampling."
+}

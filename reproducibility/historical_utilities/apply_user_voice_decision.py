@@ -1,7 +1,8 @@
+import os
 import csv, re, shutil, tempfile, os
 from pathlib import Path
 
-folder=Path('/Users/aleksandr/Desktop/Coursework/Voice/data/annotation_agreement')
+folder=(Path(os.environ.get('COURSEWORK_ROOT', Path(__file__).resolve().parents[2])) / 'Voice/data/annotation_agreement')
 path=folder/'consensus_proposals.csv'
 backup=folder/'consensus_proposals_before_user_decision.csv'
 with path.open(encoding='utf-8-sig',newline='') as f:

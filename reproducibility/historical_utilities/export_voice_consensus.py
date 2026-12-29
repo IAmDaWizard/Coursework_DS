@@ -1,6 +1,7 @@
+import os
 import csv
 from pathlib import Path
-root=Path('/Users/aleksandr/Desktop/Coursework/Voice/data')
+root=(Path(os.environ.get('COURSEWORK_ROOT', Path(__file__).resolve().parents[2])) / 'Voice/data')
 def read(p):
     with p.open(encoding='utf-8-sig',newline='') as f: return list(csv.DictReader(f))
 rows=read(root/'labels.csv')

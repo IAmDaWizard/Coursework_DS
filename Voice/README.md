@@ -1,17 +1,17 @@
 # Голосовой датасет для coursework
 
-## Состав
+## Состав и результаты
 
-- `original/Audio_Speech_Actors_01-24.zip` — официальный архив RAVDESS Speech.
-- `original/Audio_Song_Actors_01-24.zip` — официальный архив RAVDESS Song.
-- Одноимённые каталоги в `original/` — распакованные WAV-файлы: 1440 Speech и 1012 Song.
-- `enriched/external_sources/audio/` — 200 новых многометочных WAV-файлов.
-- `enriched/external_sources/RAVDESS_external_multilabel_enriched.zip` — архив новых WAV и их метаданных.
-- `enriched/external_sources/external_enrichment_manifest.csv` — только 200 новых экземпляров.
-- `enriched/external_sources/external_enrichment_instances.xlsx` — та же разметка в Excel и сводка классов.
-- `enriched/external_sources/class_summary.csv` — контроль баланса классов.
-- `enriched/external_sources/validation_report.json` — результаты автоматической проверки.
-- `labels.csv` — единая разметка 2452 оригинальных и 200 новых файлов; имя каждого экземпляра находится в поле `file_name`, путь — в `relative_path`.
+Все пути ниже указаны относительно Voice/:
+
+- `data/original/` — исходные WAV RAVDESS, 2 452 файла до удаления повтора при разбиении.
+- `data/enriched/audio/` — 200 реальных составных записей; `data/enriched/external_sources/` — исходные фрагменты.
+- `data/labels.csv` — базовые метки; `data/manual_audio_verified.csv` — итоговые пары для обучения.
+- `data/annotation_agreement/` — текущая согласованная разметка и расчёты согласия.
+- `data/qwen_3000/` — 3 000 синтетических WAV, спектрограммы и проверка качества.
+- `data/experiment_plans/` — фактические составы обучения и валидации.
+- `data/cnn_cv_selected34_v1/` — результаты 30 итоговых моделей, кривые и тест.
+- `label_studio/` — интерфейс разметки и таблица соответствия имён.
 
 ## Структура RAVDESS
 
@@ -47,3 +47,12 @@ AlbEmo v1.0. Для класса `calm` использованы записи `b
 - RAVDESS: https://zenodo.org/records/1188976
 - AlbEmo v1.0: https://zenodo.org/records/21638085
 - Berlin EmoDB 2.0: https://zenodo.org/records/17651657
+## Актуальные результаты и запуск
+
+Финальная серия: `data/cnn_cv_selected34_v1/`, шесть вариантов × пять фолдов.
+Обучение: `scripts/cnn_cv_selected34.py`; отдельная оценка сохранённых весов:
+`scripts/evaluate_audio_final_test34.py --out НОВАЯ_ПАПКА`.
+Данные по умолчанию ищутся рядом с кодом; путь можно изменить через VOICE_DATA_ROOT.
+Команды проверки без обучения, зависимости и ограничения — в [корневом README](../README.md).
+Групповой bootstrap по пяти тестовым дикторам сохранён в `data/cnn_cv_selected34_v1/final_test/paired_bootstrap.json`.
+Тест RAVDESS одноярлыковый. Код не локализует границы эмоций.

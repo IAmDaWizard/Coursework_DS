@@ -1,5 +1,6 @@
 # Local tools and environments
 .DS_Store
+/submission_private/
 .idea/
 .venv*/
 .labelstudio-venv/

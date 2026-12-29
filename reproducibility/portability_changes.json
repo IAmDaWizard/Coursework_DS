@@ -1,0 +1,7 @@
+{
+  "Voice/scripts/cnn_pilot_repro.py": {
+    "historical_sha256": "25a52961eda7b84ae2849ae9198ba2aa01711845a5bca0cef5abcef36dfc2d81",
+    "portable_sha256": "41c4e2044c2124b075428a2a57f11e4cd9c499ca12f373527864333ec07a57b5",
+    "change": "Only data path now configurable via VOICE_DATA_ROOT / COURSEWORK_ROOT; historical run metadata unchanged."
+  }
+}

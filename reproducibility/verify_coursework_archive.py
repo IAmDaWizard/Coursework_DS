@@ -1,18 +1,29 @@
 """Read-only integrity checks for retained experiment inputs and outputs."""
 import hashlib
+import os
 import json
 from pathlib import Path
 
-root = Path('/Users/aleksandr/Desktop/Coursework')
+root = Path(os.environ.get('COURSEWORK_ROOT', Path(__file__).resolve().parents[1])).expanduser().resolve()
 voice = root / 'Voice'
 tab = root / 'Phishing_Enrichment'
 cfg = json.loads((voice / 'data/cnn_cv_selected34_v1/config.json').read_text())
 issues = []
+documented = json.loads((root / 'reproducibility/portability_changes.json').read_text())
 def check(path, expected):
+    # Resolve historical absolute paths against the selected copy of the project.
+    marker = '/Coursework/'
+    if marker in str(path):
+        path = root / str(path).split(marker, 1)[1]
     if not path.is_file():
         issues.append('MISSING ' + str(path)); return
     h = hashlib.sha256(path.read_bytes()).hexdigest()
-    if h != expected: issues.append('HASH ' + str(path))
+    if h != expected:
+        note = documented.get(path.relative_to(root).as_posix(), {})
+        if note.get('historical_sha256') == expected and note.get('portable_sha256') == h:
+            print('DOCUMENTED PATH-ONLY CHANGE', path.relative_to(root))
+        else:
+            issues.append('HASH ' + str(path))
 
 check(voice / 'scripts/cnn_cv_selected34.py', cfg['script_sha256'])
 for name, h in cfg['dependencies'].items(): check(voice / 'scripts' / name, h)

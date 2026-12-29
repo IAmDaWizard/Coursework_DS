@@ -1,3 +1,4 @@
+import os
 """Recompute missing enriched Log-Mel features; never overwrite existing files."""
 import csv
 import hashlib
@@ -7,7 +8,7 @@ from pathlib import Path
 import numpy as np
 import torch
 
-VOICE = Path('/Users/aleksandr/Desktop/Coursework/Voice')
+VOICE = (Path(os.environ.get('COURSEWORK_ROOT', Path(__file__).resolve().parents[2])) / 'Voice')
 DATA = VOICE / 'data'
 
 
