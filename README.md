@@ -1,235 +1,62 @@
-# Курсовой проект: обогащение и анализ датасетов
+# Курсовой проект: влияние обогащения данных на обучение моделей
 
-## Что сдавать и где результаты
+Сравнение исходных данных, ручного обогащения, синтетики и их сочетания по качеству, устойчивости и затратам. Два направления: классификация фишинговых сайтов (CatBoost) и многометочная классификация эмоций в аудио (CNN).
 
-- EDA до и после обогащения: четыре ноутбука в `Phishing_Enrichment/` и `Voice/`.
-- Код подготовки, генерации и обучения: `Phishing_Enrichment/scripts/`, `Voice/scripts/` и скрипты в `Voice/`. Окружения: `reproducibility/environments/`.
-- Метрики, планы и кривые финальных запусков: `Phishing_Enrichment/data/catboost_seed44_v1/` и `Voice/data/cnn_cv_selected34_v1/`. Итоговое сравнение: `final_comparison_slide14/`.
-- Разметка и согласованность: `Voice/data/annotation_agreement/`, `Voice/label_studio/label_config.xml`, `docs/Codebook.docx`.
-- Журнал: `docs/Журнал учета работ.docx`. `docs/main.tex` — шаблон/черновик отчёта, не подтверждение готовности отчёта.
+## Быстрый обзор
 
-WAV, спектрограммы, веса моделей и локальная база Label Studio не входят в Git. Для воспроизведения и сдачи нужны отдельные архивы данных и весов с инструкцией по распаковке; исходные корпуса получать по условиям их лицензий. Метаданные и метрики в Git не заменяют эти архивы. Ограничения реконструкции табличных признаков описаны в `Phishing_Enrichment/README_training_v2.md`.
+| Этап | Табличные данные | Аудио |
+|---|---|---|
+| EDA до и после | [Исходный](Phishing_Enrichment/Phishing_Websites_EDA.ipynb), [после](Phishing_Enrichment/Phishing_Websites_EDA_After_Enrichment.ipynb) | [Исходный](Voice/RAVDESS_EDA_Original.ipynb), [после](Voice/RAVDESS_EDA_After_Enrichment.ipynb) |
+| Подготовка и обучение | [Скрипты](Phishing_Enrichment/scripts/), [протокол](Phishing_Enrichment/README_training_v2.md) | [Скрипты](Voice/scripts/), [разметка](Voice/label_studio/README.md) |
+| Валидация | [Метрики CV](Phishing_Enrichment/data/catboost_seed44_v1/validation_summary.csv), [тест](Phishing_Enrichment/data/catboost_seed44_v1/test_summary.csv) | [Метрики CV](Voice/data/cnn_cv_selected34_v1/fold_metrics.csv), [тест](Voice/data/cnn_cv_selected34_v1/final_test/summary.csv) |
+| Устойчивость и затраты | [Шум и кривые](Phishing_Enrichment/data/catboost_seed44_v1/) | [Шум и кривые](Voice/data/cnn_cv_selected34_v1/) |
 
-Репозиторий содержит материалы курсового проекта по подготовке, обогащению и разведочному анализу двух независимых наборов данных:
+Итоговые таблицы и выводы: [сравнение](final_comparison_slide14/report.md), [CSV](final_comparison_slide14/comparison.csv).
 
-1. датасета признаков фишинговых веб-сайтов;
-2. голосового датасета распознавания эмоций.
+## Данные и постановка
 
-В репозитории находятся код подготовки данных, EDA-ноутбуки, конфигурация разметки, табличные данные и метаданные результатов. Тяжёлые аудиофайлы и веса распространяются отдельно.
+- **Сайты:** [UCI Phishing Websites](https://archive.ics.uci.edu/dataset/327/phishing%20websites), 11 055 строк. Добавлено 100 объектов: 50 фишинговых из PhishTank и 50 кандидатов легитимного класса из Tranco. Источники и ограничения описаны в [README направления](Phishing_Enrichment/README.md).
+- **Аудио:** [RAVDESS](https://zenodo.org/records/1188976), 2 452 записи с одной меткой. Из [AlbEmo](https://zenodo.org/records/21638085) и [Berlin EmoDB](https://zenodo.org/records/17651657) подготовлено 200 составных записей с двумя эмоциями. Для calm использован приближённый прокси boredom. Дополнительно сгенерировано 3 000 записей Qwen3-TTS.
+- **Синтетика таблиц:** TVAE; сравниваются добавления 100 и 11 055 строк. Для аудио сравниваются 200 и 3 000 синтетических записей.
+- **Разметка:** [Codebook](docs/Codebook.docx), [попарное согласие и κ](Voice/data/annotation_agreement/consensus_results/summary.json), [конфигурация Label Studio](Voice/label_studio/label_config.xml).
 
-## Задачи проекта
+## Эксперименты
 
-| Направление | Постановка | Входные данные | Целевая переменная |
-|---|---|---|---|
-| Фишинговые сайты | Бинарная классификация | 30 категориальных признаков URL, домена и веб-страницы | `Result`: `-1` — phishing, `1` — legitimate |
-| Эмоции в голосе | Многометочная классификация | Log-Mel-спектрограмма полного WAV-файла | Multi-hot-вектор из 8 эмоций |
+Для каждой задачи шесть вариантов: исходный, с ручным обогащением, с малой синтетикой, с ручным и малой синтетикой, с полной синтетикой, с ручным и полной синтетикой. Варианты сравниваются на одинаковых пяти фолдах; параметры и seed зафиксированы внутри каждой задачи.
 
-## Структура репозитория
+- **CatBoost:** [обучение](Phishing_Enrichment/scripts/train_tabular_seed44.py), seed 44, 486 деревьев. Метрики F1, ROC AUC, log loss и другие; время и пик RSS отдельного процесса. Ручные строки — приближённая реконструкция, не полные исходные наблюдения. Подробности и ограничения выбора донора — в [протоколе](Phishing_Enrichment/data/enrichment_train_only_v2/protocol.json).
+- **CNN:** [обучение](Voice/scripts/cnn_cv_selected34.py), seed 42, обучение с нуля на Log-Mel. Метрики macro/micro F1, AUC, BCE, Hamming loss; шум добавляется к спектрограммам. [Конфигурация](Voice/data/cnn_cv_selected34_v1/config.json) и [парный bootstrap](Voice/data/cnn_cv_selected34_v1/final_test/paired_bootstrap.json) сохранены. Тест RAVDESS одноярлыковый и не доказывает качество распознавания двух эмоций.
 
-```text
-Coursework/
-├── README.md
-├── Phishing_Enrichment/
-│   ├── README.md
-│   ├── Phishing_Websites_EDA.ipynb
-│   └── Phishing_Websites_EDA_After_Enrichment.ipynb
-└── Voice/
-    ├── README.md
-    ├── RAVDESS_EDA_Original.ipynb
-    ├── RAVDESS_EDA_After_Enrichment.ipynb
-    ├── generate_log_mel_spectrograms.py
-    └── label_studio/
-        ├── README.md
-        ├── label_config.xml
-        ├── prepare_blind_import.py
-        └── blind_file_mapping.csv
-```
+Разброс по фолдам описательный: фолды зависимы. Метки Qwen заданы промптами, а не независимыми экспертами. Дополнительная многометочная проверка ограничена пересечением дикторов и предшествующим использованием данных.
 
-Внутри каталогов данных Git отслеживает выбранные таблицы, метаданные и метрики. Исключения для больших файлов, виртуальных окружений и локального хранилища Label Studio перечислены в `.gitignore`.
+## Данные и окружение
 
-## 1. Датасет фишинговых сайтов
+Код, таблицы, планы и метрики находятся в Git. WAV, NPY, веса моделей и база Label Studio не включены. Материалы проекта: [Google Drive](https://drive.google.com/drive/folders/1JOyd9zUkhbZLx0jNxigrjXPjIiCPCE3L?hl=ru). Для воспроизведения нужны исходные корпуса и архивы данных; соблюдайте лицензии. Распакуйте их так, чтобы файлы находились в Voice/data/ и Phishing_Enrichment/data/ согласно путям в конфигурациях.
 
-Основой является [Phishing Websites](https://archive.ics.uci.edu/dataset/327/phishing%20websites) из UCI Machine Learning Repository.
+Версии библиотек: [окружения](reproducibility/environments/). Используются Python, Jupyter, NumPy, pandas, scikit-learn, CatBoost, PyTorch, torchaudio, TVAE и Label Studio.
 
-### Исходные и итоговые данные
+Пример отдельного окружения для табличной модели:
 
-| Характеристика | Исходный набор | После обогащения |
-|---|---:|---:|
-| Объекты | 11 055 | 11 155 |
-| Входные признаки | 30 | 30 |
-| Phishing | 4 898 | 4 948 |
-| Legitimate | 6 157 | 6 207 |
-
-Добавлено 100 объектов: 50 фишинговых URL из PhishTank и 50 кандидатов легитимного класса на основе списка Tranco. Схема исходного ARFF сохранена. Для недоступных наблюдений применялась импутация по ближайшему объекту того же класса; часть исторических признаков рассчитана с использованием явно обозначенных прокси.
-
-Подробное описание признаков, источников и ограничений приведено в [`Phishing_Enrichment/README.md`](Phishing_Enrichment/README.md).
-
-### EDA
-
-- `Phishing_Websites_EDA.ipynb` — анализ исходного датасета;
-- `Phishing_Websites_EDA_After_Enrichment.ipynb` — сравнение исходного и обогащённого наборов.
-
-В анализ входят проверка размерности, допустимых значений и пропусков, распределение классов, поиск дубликатов и конфликтующих меток, а также сравнение распределений признаков до и после обогащения.
-
-## 2. Голосовой датасет эмоций
-
-Основой является [RAVDESS](https://zenodo.org/records/1188976): 1 440 речевых и 1 012 песенных WAV-файлов, всего 2 452 объекта.
-
-Для обогащения использованы независимые записи:
-
-- [AlbEmo v1.0](https://zenodo.org/records/21638085) на албанском языке;
-- [Berlin EmoDB 2.0](https://zenodo.org/records/17651657) на немецком языке.
-
-Из внешних корпусов отобрано 400 эмоциональных фрагментов. Каждые два фрагмента разных классов объединены в один файл с линейным crossfade длительностью 0,350 секунды. Получено 200 новых многометочных WAV-файлов. Каждая из восьми эмоций встречается в обогащении 50 раз.
-
-### Классы
-
-| Код | Эмоция |
-|---:|---|
-| 01 | neutral |
-| 02 | calm |
-| 03 | happy |
-| 04 | sad |
-| 05 | angry |
-| 06 | fearful |
-| 07 | disgust |
-| 08 | surprised |
-
-Для класса `calm` использована метка `boredom` из Berlin EmoDB как приближённое соответствие. Это ограничение учитывается при интерпретации результатов.
-
-### Постановка обучения
-
-Каждый WAV преобразуется в одну Log-Mel-спектрограмму. Модель должна выдавать восемь независимых вероятностей эмоций. У исходных файлов активна одна метка, у обогащённых — две. Порядок эмоций в основном таргете не учитывается.
-
-Планируемая схема модели:
-
-```text
-WAV → Log-Mel-спектрограмма → 8 логитов → sigmoid → одна или несколько эмоций
-```
-
-Для обучения предполагается использовать `BCEWithLogitsLoss`, а для оценки — micro/macro F1, precision, recall, Hamming loss и exact match.
-
-### Параметры Log-Mel
-
-| Параметр | Значение |
-|---|---:|
-| `sample_rate` | 48 000 |
-| `n_fft` | 2 048 |
-| `win_length` | 2 048 |
-| `hop_length` | 512 |
-| `n_mels` | 128 |
-| `f_min` | 20 Гц |
-| `f_max` | 24 000 Гц |
-| `power` | 2.0 |
-
-Скриптом создано 2 652 массива `.npy` формы `[128, T]`. Временная длина сохраняется исходной; padding и стандартизация на этапе генерации не выполняются. При обучении предполагается динамический padding внутри batch, а mean и standard deviation должны рассчитываться только по train-выборке.
-
-### Разметка в Label Studio
-
-Исходные классы AlbEmo и EmoDB использовались при формировании составных файлов. В Label Studio выполнялась ручная проверка эмоций и сегментная разметка временных участков. Перед импортом имена файлов были псевдонимизированы, чтобы название не раскрывало исходные классы аннотаторам.
-
-- `Voice/label_studio/label_config.xml` — воспроизводимая конфигурация интерфейса;
-- `Voice/label_studio/prepare_blind_import.py` — подготовка псевдонимизированного импорта;
-- `Voice/label_studio/blind_file_mapping.csv` — таблица соответствия технических и исходных имён;
-- `Voice/label_studio/README.md` — правила сегментной разметки и экспорта.
-
-## Данные
-
-Датасеты и остальные материалы проекта размещены в общей папке:
-
-**[Google Drive — материалы курсового проекта](https://drive.google.com/drive/folders/1JOyd9zUkhbZLx0jNxigrjXPjIiCPCE3L?hl=ru)**
-
-После загрузки ожидается следующая базовая структура:
-
-```text
-Phishing_Enrichment/data/
-├── original/
-└── enriched/
-
-Voice/data/
-├── original/
-├── enriched/
-├── spectrograms/
-├── annotations/
-└── labels.csv
-```
-
-## Установка окружения
-
-Рекомендуется Python 3.10–3.12.
-
-```bash
+~~~bash
 python3 -m venv .venv
 source .venv/bin/activate
-python3 -m pip install --upgrade pip
-python3 -m pip install jupyter pandas numpy matplotlib scikit-learn torch torchaudio
-```
+python -m pip install -r reproducibility/environments/requirements-catboost.txt scikit-learn
+~~~
 
-Для работы с аудиоразметкой Label Studio рекомендуется устанавливать в отдельное окружение:
+EDA можно открыть в Jupyter после установки jupyter, pandas, numpy и matplotlib. Для CNN используйте отдельное окружение с PyTorch, NumPy и scikit-learn; версии исходного запуска записаны в конфигурации.
 
-```bash
-python3.12 -m venv Voice/.labelstudio-venv
-source Voice/.labelstudio-venv/bin/activate
-python3 -m pip install label-studio
-```
+## Повторный запуск
 
-## Запуск EDA
+Из корня репозитория, после восстановления данных:
 
-Из корня репозитория:
+~~~bash
+python Phishing_Enrichment/scripts/train_tabular_seed44.py
+python Voice/scripts/cnn_cv_selected34.py
+~~~
 
-```bash
-source .venv/bin/activate
-jupyter notebook
-```
+Скрипты запускают обучение, а не только чтение метрик. CatBoost отказывается перезаписывать существующий каталог результатов; CNN проверяет конфигурацию и пропускает готовые запуски. Для нового полного прогона используйте отдельную копию проекта без каталогов результатов. Некоторые аудиоскрипты содержат абсолютный путь к исходной рабочей папке: на другом компьютере потребуется настроить путь к данным. Изменение скрипта меняет его хеш, поэтому старые результаты нельзя считать идентичными новому запуску.
 
-Ноутбуки следует запускать без изменения относительной структуры каталогов, поскольку они обращаются к соответствующим папкам `data/`.
+## Документы
 
-## Генерация спектрограмм
-
-Перед полной обработкой можно проверить структуру данных и одну тестовую трансформацию:
-
-```bash
-cd Voice
-python generate_log_mel_spectrograms.py --check-only
-```
-
-Полная генерация:
-
-```bash
-python generate_log_mel_spectrograms.py
-```
-
-Скрипт создаёт отдельный `.npy` для каждого WAV и записывает его имя в столбец `spectrogram_file_name` файла `Voice/data/labels.csv`. Исходные аудиофайлы не изменяются.
-
-## Используемые библиотеки и инструменты
-
-- Python;
-- Jupyter Notebook;
-- pandas, NumPy;
-- Matplotlib;
-- scikit-learn;
-- PyTorch и torchaudio;
-- Label Studio;
-- Git и GitHub.
-
-## Текущий статус
-
-- выполнен EDA двух исходных датасетов;
-- выполнено обогащение обоих датасетов;
-- выполнен сравнительный EDA после обогащения;
-- подготовлена разметка 200 составных аудиофайлов в Label Studio;
-- для всех 2 652 аудиофайлов созданы Log-Mel-спектрограммы;
-- обучение и итоговая валидация моделей являются следующим этапом проекта.
-
-## Ограничения
-
-- исходные URL отсутствуют в итоговом фишинговом ARFF;
-- часть исторических веб-признаков рассчитана приближённо или импутирована;
-- AlbEmo, EmoDB и RAVDESS различаются по языку, условиям записи и составу дикторов;
-- `boredom` не полностью эквивалентен `calm`;
-- составные аудиофайлы содержат искусственно созданный crossfade;
-- при разбиении аудиоданных необходимо исключить попадание связанных записей одного диктора или источника в разные выборки.
-
-## Безопасность
-
-Фишинговые URL потенциально опасны. Их не следует открывать вручную в обычном браузере, вводить на таких страницах данные или отключать защитные механизмы. Анализ должен выполняться статически либо в изолированной среде.
+- [Codebook](docs/Codebook.docx), [журнал работ](docs/Журнал%20учета%20работ.docx).
+- [Чек-лист сдачи](SUBMISSION_CHECKLIST.md). Отчёт и архивы датасетов подаются отдельно; исходный LaTeX в docs/main.tex является черновиком.
